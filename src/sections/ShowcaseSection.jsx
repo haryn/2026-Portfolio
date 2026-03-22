@@ -49,16 +49,14 @@ const AppShowcase = () => {
         <div className="showcaselayout">
           <div ref={rydeRef} className="first-project-wrapper">
             <div className="image-wrapper">
-              <img src="/images/project1.png" alt="Ryde App Interface" />
+              <img src="/images/project1.png" alt="Elliott AC Re-Brand" />
             </div>
             <div className="text-content">
               <h2>
-                On-Demand Rides Made Simple with a Powerful, User-Friendly App
-                called Ryde
+                Elliott AC: Enterprise Re-Brand and marketing consultation with SEO Domination
               </h2>
               <p className="text-white-50 md:text-xl">
-                An app built with React Native, Expo, & TailwindCSS for a fast,
-                user-friendly experience.
+                Complete re-architecture of brand identity fused with high-performance SEO strategy—transforming a local HVAC business into a lead-generation machine.
               </p>
             </div>
           </div>
@@ -68,17 +66,17 @@ const AppShowcase = () => {
               <div className="image-wrapper bg-[#FFEFDB]">
                 <img
                   src="/images/project2.png"
-                  alt="Library Management Platform"
+                  alt="Trading-psychology Journal AI"
                 />
               </div>
-              <h2>The Library Management Platform</h2>
+              <h2>Trading-psychology Journal AI: NLP-Powered Trading Psychology Coach</h2>
             </div>
 
             <div className="project" ref={ycDirectoryRef}>
               <div className="image-wrapper bg-[#FFE7EB]">
-                <img src="/images/project3.png" alt="YC Directory App" />
+                <img src="/images/project3.png" alt="AI Multimedia Systems" />
               </div>
-              <h2>YC Directory - A Startup Showcase App</h2>
+              <h2>AI Multimedia Systems: Intelligent Content Pipelines</h2>
             </div>
           </div>
         </div>

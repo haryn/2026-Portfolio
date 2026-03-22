@@ -2,7 +2,7 @@ import gsap from "gsap";
 import { useGSAP } from "@gsap/react";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
-import { expCards } from "../constants";
+import { expCards, experienceImages } from "../constants";
 import TitleHeader from "../components/TitleHeader";
 import GlowCard from "../components/GlowCard";
 
@@ -10,83 +10,82 @@ gsap.registerPlugin(ScrollTrigger);
 
 const Experience = () => {
   useGSAP(() => {
-    // Loop through each timeline card and animate them in
-    // as the user scrolls to each card
+    // Animate Experience Cards (Left side mainly)
     gsap.utils.toArray(".timeline-card").forEach((card) => {
-      // Animate the card coming in from the left
-      // and fade in
       gsap.from(card, {
-        // Move the card in from the left
         xPercent: -100,
-        // Make the card invisible at the start
         opacity: 0,
-        // Set the origin of the animation to the left side of the card
         transformOrigin: "left left",
-        // Animate over 1 second
         duration: 1,
-        // Use a power2 ease-in-out curve
         ease: "power2.inOut",
-        // Trigger the animation when the card is 80% of the way down the screen
         scrollTrigger: {
-          // The card is the trigger element
           trigger: card,
-          // Trigger the animation when the card is 80% down the screen
           start: "top 80%",
         },
       });
     });
 
-    // Animate the timeline height as the user scrolls
-    // from the top of the timeline to 70% down the screen
-    // The timeline height should scale down from 1 to 0
-    // as the user scrolls up the screen
-    gsap.to(".timeline", {
-      // Set the origin of the animation to the bottom of the timeline
-      transformOrigin: "bottom bottom",
-      // Animate the timeline height over 1 second
-      ease: "power1.inOut",
-      // Trigger the animation when the timeline is at the top of the screen
-      // and end it when the timeline is at 70% down the screen
-      scrollTrigger: {
-        trigger: ".timeline",
-        start: "top center",
-        end: "70% center",
-        // Update the animation as the user scrolls
-        onUpdate: (self) => {
-          // Scale the timeline height as the user scrolls
-          // from 1 to 0 as the user scrolls up the screen
-          gsap.to(".timeline", {
-            scaleY: 1 - self.progress,
-          });
+    // Animate New Images Slide In Left
+    gsap.utils.toArray(".slide-in-left").forEach((img) => {
+      gsap.from(img, {
+        x: -100,
+        opacity: 0,
+        duration: 1,
+        ease: "power2.inOut",
+        scrollTrigger: {
+          trigger: img,
+          start: "top 80%",
         },
-      },
+      });
     });
 
-    // Loop through each expText element and animate them in
-    // as the user scrolls to each text element
-    gsap.utils.toArray(".expText").forEach((text) => {
-      // Animate the text opacity from 0 to 1
-      // and move it from the left to its final position
-      // over 1 second with a power2 ease-in-out curve
-      gsap.from(text, {
-        // Set the opacity of the text to 0
+    // Animate New Images Slide In Right
+    gsap.utils.toArray(".slide-in-right").forEach((img) => {
+      gsap.from(img, {
+        x: 100,
         opacity: 0,
-        // Move the text from the left to its final position
-        // (xPercent: 0 means the text is at its final position)
-        xPercent: 0,
-        // Animate over 1 second
         duration: 1,
-        // Use a power2 ease-in-out curve
         ease: "power2.inOut",
-        // Trigger the animation when the text is 60% down the screen
         scrollTrigger: {
-          // The text is the trigger element
+          trigger: img,
+          start: "top 80%",
+        },
+      });
+    });
+
+    // Timeline Growth Animation
+    gsap.utils.toArray(".timeline").forEach((line) => {
+        gsap.to(line, {
+        transformOrigin: "bottom bottom",
+        ease: "power1.inOut",
+        scrollTrigger: {
+            trigger: line, // Trigger each line segment individually
+            start: "top center",
+            end: "bottom center",
+            scrub: true, // Smooth scrubbing
+            onUpdate: (self) => {
+             // Adjust logic if needed, but simple scrub might be better for continuous feel
+             // keeping original logic approximate for now but per-element
+             gsap.to(line, { scaleY: 1 - self.progress }); 
+            },
+        },
+        });
+    });
+
+
+    // Text Animation
+    gsap.utils.toArray(".expText").forEach((text) => {
+      gsap.from(text, {
+        opacity: 0,
+        xPercent: 0, // Kept from original, essentially just fade in?
+        duration: 1,
+        ease: "power2.inOut",
+        scrollTrigger: {
           trigger: text,
-          // Trigger the animation when the text is 60% down the screen
           start: "top 60%",
         },
       });
-    }, "<"); // position parameter - insert at the start of the animation
+    });
   }, []);
 
   return (
@@ -101,12 +100,35 @@ const Experience = () => {
         />
         <div className="mt-32 relative">
           <div className="relative z-50 xl:space-y-32 space-y-10">
-            {expCards.map((card) => (
-              <div key={card.title} className="exp-card-wrapper">
+            
+            {/* ROW 1: Consulting (Left) & Design (Right) */}
+            <div className="exp-card-wrapper">
+                <div className="xl:w-2/6 flex justify-center items-center">
+                    <GlowCard showContent={false} className="slide-in-left w-4/5 md:w-5/4">
+                        <img src={experienceImages[0]} alt="consulting" className="w-full h-full object-contain" />
+                    </GlowCard>
+                </div>
+                <div className="xl:w-4/6">
+                  <div className="flex items-start h-full">
+                    <div className="timeline-wrapper">
+                      <div className="timeline" />
+                      <div className="gradient-line w-1 h-full" />
+                    </div>
+                    <div className="flex items-center justify-start xl:pl-20 md:pl-10 pl-5 w-full">
+                        <GlowCard showContent={false} className="slide-in-right w-2/3 md:w-1/2">
+                            <img src={experienceImages[1]} alt="design" className="w-full h-full object-contain" />
+                        </GlowCard>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            {/* ROW 2: Experience Card 1 */}
+            <div className="exp-card-wrapper timeline-card">
                 <div className="xl:w-2/6">
-                  <GlowCard card={card}>
+                  <GlowCard card={expCards[0]}>
                     <div>
-                      <img src={card.imgPath} alt="exp-img" />
+                      <img src={expCards[0].imgPath} alt="exp-img" />
                     </div>
                   </GlowCard>
                 </div>
@@ -118,18 +140,18 @@ const Experience = () => {
                     </div>
                     <div className="expText flex xl:gap-20 md:gap-10 gap-5 relative z-20">
                       <div className="timeline-logo">
-                        <img src={card.logoPath} alt="logo" />
+                        <img src={expCards[0].logoPath} alt="logo" />
                       </div>
                       <div>
-                        <h1 className="font-semibold text-3xl">{card.title}</h1>
+                        <h1 className="font-semibold text-3xl">{expCards[0].title}</h1>
                         <p className="my-5 text-white-50">
-                          🗓️&nbsp;{card.date}
+                          🗓️&nbsp;{expCards[0].date}
                         </p>
                         <p className="text-[#839CB5] italic">
                           Responsibilities
                         </p>
                         <ul className="list-disc ms-5 mt-5 flex flex-col gap-5 text-white-50">
-                          {card.responsibilities.map(
+                          {expCards[0].responsibilities.map(
                             (responsibility, index) => (
                               <li key={index} className="text-lg">
                                 {responsibility}
@@ -141,8 +163,112 @@ const Experience = () => {
                     </div>
                   </div>
                 </div>
-              </div>
-            ))}
+            </div>
+
+            {/* ROW 3: Programming (Left) & Drone (Right) */}
+            <div className="exp-card-wrapper">
+                <div className="xl:w-2/6 flex justify-center items-center">
+                    <GlowCard showContent={false} className="slide-in-left w-5/4 md:w-5/4">
+                        <img src={experienceImages[2]} alt="programming" className="w-full h-full object-contain" />
+                    </GlowCard>
+                </div>
+                <div className="xl:w-4/6">
+                  <div className="flex items-start h-full">
+                    <div className="timeline-wrapper">
+                      <div className="timeline" />
+                      <div className="gradient-line w-1 h-full" />
+                    </div>
+                    <div className="flex items-center justify-start xl:pl-20 md:pl-10 pl-5 w-full">
+                        <GlowCard showContent={false} className="slide-in-right w-2/3 md:w-1/2">
+                            <img src={experienceImages[3]} alt="drone" className="w-full h-full object-contain" />
+                        </GlowCard>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+            {/* ROW 4: Experience Card 2 */}
+            <div className="exp-card-wrapper timeline-card">
+                <div className="xl:w-2/6">
+                  <GlowCard card={expCards[1]}>
+                    <div>
+                      <img src={expCards[1].imgPath} alt="exp-img" />
+                    </div>
+                  </GlowCard>
+                </div>
+                <div className="xl:w-4/6">
+                  <div className="flex items-start">
+                    <div className="timeline-wrapper">
+                      <div className="timeline" />
+                      <div className="gradient-line w-1 h-full" />
+                    </div>
+                    <div className="expText flex xl:gap-20 md:gap-10 gap-5 relative z-20">
+                      <div className="timeline-logo">
+                        <img src={expCards[1].logoPath} alt="logo" />
+                      </div>
+                      <div>
+                        <h1 className="font-semibold text-3xl">{expCards[1].title}</h1>
+                        <p className="my-5 text-white-50">
+                          🗓️&nbsp;{expCards[1].date}
+                        </p>
+                        <p className="text-[#839CB5] italic">
+                          Responsibilities
+                        </p>
+                        <ul className="list-disc ms-5 mt-5 flex flex-col gap-5 text-white-50">
+                          {expCards[1].responsibilities.map(
+                            (responsibility, index) => (
+                              <li key={index} className="text-lg">
+                                {responsibility}
+                              </li>
+                            )
+                          )}
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+
+             {/* ROW 5: Spanish (Left) & Interpreter Card (Right) */}
+             <div className="exp-card-wrapper timeline-card">
+                <div className="xl:w-2/6 flex justify-center items-center">
+                    <GlowCard showContent={false} className="slide-in-left w-5/4 md:w-5/4">
+                        <img src={experienceImages[4]} alt="spanish_english" className="w-full h-full object-contain" />
+                    </GlowCard>
+                </div>
+                <div className="xl:w-4/6">
+                  <div className="flex items-start">
+                    <div className="timeline-wrapper">
+                      <div className="timeline" />
+                      <div className="gradient-line w-1 h-full" />
+                    </div>
+                    <div className="expText flex xl:gap-20 md:gap-10 gap-5 relative z-20">
+                      <div className="timeline-logo">
+                        <img src={expCards[2].logoPath} alt="logo" />
+                      </div>
+                      <div>
+                        <h1 className="font-semibold text-3xl">{expCards[2].title}</h1>
+                        <p className="my-5 text-white-50">
+                          🗓️&nbsp;{expCards[2].date}
+                        </p>
+                        <p className="text-[#839CB5] italic">
+                          Responsibilities
+                        </p>
+                        <ul className="list-disc ms-5 mt-5 flex flex-col gap-5 text-white-50">
+                          {expCards[2].responsibilities.map(
+                            (responsibility, index) => (
+                              <li key={index} className="text-lg">
+                                {responsibility}
+                              </li>
+                            )
+                          )}
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+             </div>
+
           </div>
         </div>
       </div>
