@@ -13,6 +13,7 @@ const ShowcaseSection = () => {
       title: "Elliott AC: Enterprise Re-Brand & SEO Strategy",
       image: "/images/elliot_ac.webp",
       bgColor: "bg-blue-900/20",
+      url: "https://elliottac.com/",
       content: {
         challenge: "Local HVAC company needed a full identity overhaul with digital lead generation.",
         solution: "Complete brand identity system fused with high-performance SEO architecture.",
@@ -27,6 +28,7 @@ const ShowcaseSection = () => {
       title: "AI Trading Journal & Coaching System",
       image: "/images/mind_edge.webp",
       bgColor: "bg-[#FFEFDB]/10",
+      url: "https://github.com/haryn/",
       content: {
         challenge: "Traders suffer from recurring psychological pitfalls and inconsistent journaling.",
         solution: "Full-stack web application with journaling, analytics, and RAG-based AI coach.",
@@ -41,6 +43,7 @@ const ShowcaseSection = () => {
       title: "NTXautowerks: Rapid Rebrand & SEO Recovery",
       image: "/images/ntxautowerks.webp",
       bgColor: "bg-[#FFE7EB]/10",
+      url: "https://ntxautowerks.com/",
       content: {
         challenge: "15-year client rebranded and moved, losing first-page Google ranking.",
         solution: "Full visual rebrand aligned to new identity and updated tech stack.",
@@ -55,6 +58,7 @@ const ShowcaseSection = () => {
       title: "Automated Ebook-to-Audiobook Pipeline",
       image: "/images/programing.webp",
       bgColor: "bg-green-900/10",
+      url: "https://github.com/haryn/",
       content: {
         challenge: "Manual audiobook production is time-intensive and cost-prohibitive.",
         solution: "Multi-step content transformation pipeline with quality checkpoints.",
@@ -69,6 +73,7 @@ const ShowcaseSection = () => {
       title: "AI-Driven Binaural Audio Series",
       image: "/images/drone.webp",
       bgColor: "bg-purple-900/10",
+      url: "https://github.com/haryn/",
       content: {
         challenge: "Producing high-quality layered binaural audio for auto-suggestion at scale.",
         solution: "Framework combining scripting, frequency layering, and export automation.",
@@ -141,11 +146,19 @@ const ShowcaseSection = () => {
                   <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
                     {projects[0].title}
                   </h3>
-                  <div className="space-y-4 text-white/70 text-lg">
+                  <div className="space-y-4 text-white/70 text-lg mb-8">
                     <p><span className="font-bold text-white block">THE CHALLENGE:</span> {projects[0].content.challenge}</p>
                     <p><span className="font-bold text-white block">THE HYBRID SOLUTION:</span> {projects[0].content.solution}</p>
                     <p><span className="font-bold text-white block">STRATEGIC RESULT:</span> {projects[0].content.result}</p>
                   </div>
+                  <a 
+                    href={projects[0].url} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition-colors self-start"
+                  >
+                    View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-4 h-4" />
+                  </a>
                 </div>
               </div>
             </div>
@@ -177,10 +190,28 @@ const ShowcaseSection = () => {
                 <h3 className="text-xl font-bold text-white mb-4">
                   {project.title}
                 </h3>
-                <div className="space-y-3 text-white/60 text-sm mt-auto">
+                <div className="space-y-3 text-white/60 text-sm mb-6">
                   <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Challenge</span> {project.content.challenge}</p>
                   <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Solution</span> {project.content.solution}</p>
                   <p><span className="font-bold text-blue-400 block uppercase text-[10px] tracking-wider mb-1">AI Accelerator</span> {project.content.accelerator}</p>
+                </div>
+                <div className="mt-auto pt-4 border-t border-white/5 flex justify-between items-center">
+                   <a 
+                    href={project.url} 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-white font-bold text-sm flex items-center gap-1 hover:text-blue-400 transition-colors"
+                  >
+                    View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-3 h-3" />
+                  </a>
+                  <a 
+                    href="https://github.com/haryn/" 
+                    target="_blank" 
+                    rel="noopener noreferrer"
+                    className="text-white/40 hover:text-white transition-colors"
+                  >
+                    <img src="/images/code.svg" alt="code" className="w-5 h-5 opacity-50 hover:opacity-100" />
+                  </a>
                 </div>
               </div>
             </div>
