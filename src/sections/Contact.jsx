@@ -50,7 +50,7 @@ const Contact = () => {
       <div className="w-full h-full md:px-10 px-5">
         <TitleHeader
           title="Let's Create Your Next Breakthrough"
-          sub="Have a vision? An idea that needs marketing, marketing, development, or AI Automation? Let's talk."
+          sub="Have a vision? An idea that needs branding, development, or AI Automation? Let's talk."
         />
         <div className="grid-12-cols mt-16">
           <div className="xl:col-span-5">
