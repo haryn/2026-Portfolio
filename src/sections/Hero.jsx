@@ -26,7 +26,7 @@ const Hero = () => {
           <div className="flex flex-col gap-7">
             <div className="hero-text">
               <h1>
-                Converging Digital Mastery
+                Digital Mastery
                 <span className="slide">
                   <span className="wrapper">
                     {words.map((word, index) => (
@@ -43,15 +43,15 @@ const Hero = () => {
             </div>
 
             <div className="flex flex-col gap-2 relative z-10">
-              <h1 className="text-white-50 text-2xl font-bold font-generalsans">Into AI-Powered Automated Systems</h1>
-              <h3 className="text-white text-2xl font-bold font-generalsans">HARYN.US | Frontend/Backend Developer, Graphic/UX Designer,</h3><h3 className="text-white text-2xl font-bold font-generalsans"> Marketing Consultant, A.I. Multimedia Automation Architect</h3>
+              <h2 className="text-white-50 text-2xl font-bold font-generalsans">Designing AI-Enhanced Experiences</h2>
+              <h3 className="text-white text-2xl font-bold font-generalsans">Graphic Designer | Frontend Developer | AI Workflow Architect</h3>
               <p className="text-white-50 italic md:text-xl pointer-events-none max-w-2xl">
-              Leveraging a 28-year foundation of multimedia design and internet startup consulting to backend and frontend development and AI driven automations.
+              Leveraging 28 years of digital evolution to act as a Force Multiplier for your team. I combine the eye of a designer with the logic of an engineer, using AI to build production-ready systems at scale.
               </p>
             </div>
 
             <Button
-              text="The Complete Package"
+              text="Explore Projects"
               className="md:w-80 md:h-16 w-60 h-12"
               id="counter"
             />
