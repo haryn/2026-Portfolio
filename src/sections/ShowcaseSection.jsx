@@ -18,7 +18,10 @@ const ShowcaseSection = () => {
         solution: "Complete brand identity system fused with high-performance SEO architecture.",
         result: "Lead volume exceeded capacity; owner sold business at 3× valuation.",
       },
-      isMain: true
+      aiTransparency: {
+        workflow: "Enterprise SEO Architecture",
+        tools: ["Google Search Console", "Ahrefs", "Market Intelligence"]
+      }
     },
     {
       title: "AI Trading Journal & Coaching System",
@@ -28,6 +31,10 @@ const ShowcaseSection = () => {
         challenge: "Traders suffer from recurring psychological pitfalls and inconsistent journaling.",
         solution: "Full-stack web application with journaling, analytics, and RAG-based AI coach.",
         accelerator: "AI coach layer identifies behavioral patterns and flags psychological biases.",
+      },
+      aiTransparency: {
+        workflow: "RAG System implementation",
+        tools: ["Google AI Studio", "LangChain", "Node.js"]
       }
     },
     {
@@ -38,6 +45,10 @@ const ShowcaseSection = () => {
         challenge: "15-year client rebranded and moved, losing first-page Google ranking.",
         solution: "Full visual rebrand aligned to new identity and updated tech stack.",
         accelerator: "Custom AI workflow rebuilt the site and SEO in under 3 days.",
+      },
+      aiTransparency: {
+        workflow: "Automated Pipeline",
+        tools: ["AI-CLI", "React", "Tailwind CSS"]
       }
     },
     {
@@ -48,6 +59,10 @@ const ShowcaseSection = () => {
         challenge: "Manual audiobook production is time-intensive and cost-prohibitive.",
         solution: "Multi-step content transformation pipeline with quality checkpoints.",
         accelerator: "End-to-end AI automation: text parsing, voice synthesis, and packaging.",
+      },
+      aiTransparency: {
+        workflow: "Production Pipeline",
+        tools: ["Python", "TTS Models", "FFmpeg"]
       }
     },
     {
@@ -58,6 +73,10 @@ const ShowcaseSection = () => {
         challenge: "Producing high-quality layered binaural audio for auto-suggestion at scale.",
         solution: "Framework combining scripting, frequency layering, and export automation.",
         accelerator: "AI pipeline automated full cycle: scripting, voice generation, and mixing.",
+      },
+      aiTransparency: {
+        workflow: "AI Mastering & Synthesis",
+        tools: ["Local LLMs", "Binaural Synthesis", "Audio Automation"]
       }
     }
   ];
@@ -96,15 +115,27 @@ const ShowcaseSection = () => {
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {/* Main Project (Wide) */}
-          <div className="lg:col-span-2 project-card">
+          <div className="lg:col-span-2 project-card group relative">
             <div className={`rounded-3xl overflow-hidden border border-white/10 ${projects[0].bgColor} backdrop-blur-sm`}>
               <div className="flex flex-col md:flex-row">
-                <div className="md:w-1/2 overflow-hidden">
+                <div className="md:w-1/2 overflow-hidden relative">
                   <img 
                     src={projects[0].image} 
                     alt={projects[0].title} 
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
+                  {/* AI Transparency Overlay */}
+                  <div className="absolute inset-0 bg-black/80 flex flex-col justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 text-center">
+                    <span className="text-blue-400 font-bold mb-2 uppercase tracking-widest text-sm">System Transparency</span>
+                    <h4 className="text-white font-bold text-xl mb-4">{projects[0].aiTransparency.workflow}</h4>
+                    <div className="flex flex-wrap justify-center gap-2">
+                      {projects[0].aiTransparency.tools.map((tool, i) => (
+                        <span key={i} className="bg-white/10 text-white/80 px-3 py-1 rounded-full text-xs">
+                          {tool}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
                 </div>
                 <div className="md:w-1/2 p-8 md:p-12 flex flex-col justify-center">
                   <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
@@ -122,22 +153,34 @@ const ShowcaseSection = () => {
 
           {/* Secondary Projects Grid */}
           {projects.slice(1).map((project, index) => (
-            <div key={index} className="project-card h-full">
-              <div className={`rounded-3xl p-8 border border-white/10 ${project.bgColor} backdrop-blur-sm h-full flex flex-col`}>
-                <div className="rounded-2xl overflow-hidden mb-6 h-48 md:h-64">
+            <div key={index} className="project-card h-full group">
+              <div className={`rounded-3xl p-8 border border-white/10 ${project.bgColor} backdrop-blur-sm h-full flex flex-col relative overflow-hidden`}>
+                <div className="rounded-2xl overflow-hidden mb-6 h-48 md:h-64 relative">
                   <img 
                     src={project.image} 
                     alt={project.title} 
-                    className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
+                  {/* AI Transparency Overlay */}
+                  <div className="absolute inset-0 bg-black/80 flex flex-col justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 text-center">
+                    <span className="text-blue-400 font-bold mb-1 uppercase tracking-widest text-xs">System Transparency</span>
+                    <h4 className="text-white font-bold text-lg mb-3">{project.aiTransparency.workflow}</h4>
+                    <div className="flex flex-wrap justify-center gap-2">
+                      {project.aiTransparency.tools.map((tool, i) => (
+                        <span key={i} className="bg-white/10 text-white/80 px-2 py-1 rounded-full text-[10px]">
+                          {tool}
+                        </span>
+                      ))}
+                    </div>
+                  </div>
                 </div>
                 <h3 className="text-xl font-bold text-white mb-4">
                   {project.title}
                 </h3>
                 <div className="space-y-3 text-white/60 text-sm mt-auto">
-                  <p><span className="font-bold text-white block">CHALLENGE:</span> {project.content.challenge}</p>
-                  <p><span className="font-bold text-white block">SOLUTION:</span> {project.content.solution}</p>
-                  <p><span className="font-bold text-white block text-blue-400">AI ACCELERATOR:</span> {project.content.accelerator}</p>
+                  <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Challenge</span> {project.content.challenge}</p>
+                  <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Solution</span> {project.content.solution}</p>
+                  <p><span className="font-bold text-blue-400 block uppercase text-[10px] tracking-wider mb-1">AI Accelerator</span> {project.content.accelerator}</p>
                 </div>
               </div>
             </div>
