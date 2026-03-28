@@ -30,7 +30,7 @@ const counterItems = [
   { value: 28, suffix: "+", label: "Years of Cross-Disciplinary Mastery" },
   { value: 500, suffix: "+", label: "Enterprise-Scale Projects" },
   { value: 98, suffix: "%", label: "Strategic Partner Retention" },
-  { value: 47, suffix: "+", label: "AI-Enhanced Systems Architected" },
+  { value: 47, suffix: "+", label: "AI-Enhanced Systems" },
 ];
 
 const logoIconsList = [
