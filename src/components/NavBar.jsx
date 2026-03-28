@@ -42,6 +42,7 @@ const NavBar = () => {
 
         <div className="hidden lg:flex flex-col gap-0 items-end text-sm text-white/50 font-mono tracking-tight">
           <a href="tel:+12149973944" className="hover:text-blue-400 transition-colors">+1 (214) 997-3944</a>
+          <a href="/resume/resume.html" target="_blank" rel="noopener noreferrer" className="hover:text-blue-400 transition-colors underline-offset-2 hover:underline">View Resume</a>
         </div>
 
         <a href="#contact" className="contact-btn group">

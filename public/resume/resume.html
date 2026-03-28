@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haryn F. Murillo - Resume</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --text-dark: #1e293b;
+            --text-light: #64748b;
+            --border: #e2e8f0;
+        }
+        @media print {
+            body { background: white; margin: 0; padding: 0; }
+            .no-print { display: none; }
+            .resume-container { border: none !important; box-shadow: none !important; width: 100% !important; max-width: 100% !important; margin: 0 !important; }
+        }
+        body {
+            background-color: #f8fafc;
+            color: var(--text-dark);
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 40px 20px;
+        }
+        .resume-container {
+            background: white;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            border: 1px solid var(--border);
+            border-radius: 8px;
+        }
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h1 {
+            font-size: 32px;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--primary);
+        }
+        .subtitle {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--text-light);
+            margin-top: 5px;
+        }
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        .contact-info a {
+            color: var(--text-dark);
+            text-decoration: none;
+        }
+        .section-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: var(--primary);
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 5px;
+            margin: 30px 0 15px;
+            text-transform: uppercase;
+        }
+        .summary {
+            font-style: italic;
+            color: #475569;
+        }
+        .competencies-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        .competency-item strong {
+            display: block;
+            font-size: 14px;
+            text-transform: uppercase;
+            color: var(--text-light);
+            margin-bottom: 4px;
+        }
+        .experience-item {
+            margin-bottom: 25px;
+        }
+        .experience-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+        .job-title {
+            font-weight: bold;
+            font-size: 16px;
+        }
+        .dates {
+            font-size: 14px;
+            color: var(--text-light);
+        }
+        .company {
+            font-style: italic;
+            margin-bottom: 8px;
+        }
+        ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 5px;
+            font-size: 14px;
+        }
+        .case-study {
+            background: #f1f5f9;
+            padding: 15px;
+            border-radius: 6px;
+            margin-top: 10px;
+            font-size: 13px;
+        }
+        .case-study strong {
+            color: var(--primary);
+        }
+        .tech-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 10px;
+        }
+        .tech-tag {
+            background: #e2e8f0;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 12px;
+            color: #475569;
+        }
+        .no-print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <button class="no-print-btn no-print" onclick="window.print()">Print to PDF</button>
+
+    <div class="resume-container">
+        <header>
+            <h1>Haryn F. Murillo</h1>
+            <div class="subtitle">Graphic Designer | Frontend Developer | AI Systems Architect</div>
+            <div class="contact-info">
+                <span>📍 Arlington, Texas</span>
+                <a href="tel:+12149973944">📞 +1 (214) 997-3944</a>
+                <a href="mailto:haryn@yahoo.com">✉️ haryn@yahoo.com</a>
+                <a href="https://portfolio.haryn.us">🌐 portfolio.haryn.us</a>
+            </div>
+        </header>
+
+        <div class="summary">
+            <strong>The Force Multiplier:</strong> High-impact Hybrid Creative Technologist with 28 years of experience bridging high-fidelity design and engineering logic. Delivering synthesis-driven outcomes: where pixel-perfect aesthetics meet production-ready code and AI-augmented velocity.
+        </div>
+
+        <div class="section-title">Core Competencies</div>
+        <div class="competencies-grid">
+            <div class="competency-item">
+                <strong>Design</strong>
+                Brand Identity Systems, UI/UX, Print Production, Typography, 3D Modeling (Blender).
+            </div>
+            <div class="competency-item">
+                <strong>Development</strong>
+                React 19, Node.js, Three.js, Tailwind CSS 4, GSAP, WordPress Expert.
+            </div>
+            <div class="competency-item">
+                <strong>AI Systems</strong>
+                RAG Implementation, LLM Orchestration, Automated Production Pipelines.
+            </div>
+            <div class="competency-item">
+                <strong>Strategy</strong>
+                Enterprise SEO Architecture, Hispanic Market Fluency, Agile Project Mgmt.
+            </div>
+        </div>
+
+        <div class="section-title">Professional Experience</div>
+
+        <div class="experience-item">
+            <div class="experience-header">
+                <span class="job-title">Hybrid Creative Technologist & Brand Strategist</span>
+                <span class="dates">1999 – Present</span>
+            </div>
+            <div class="company">Freelance / Contract (Remote)</div>
+            <ul>
+                <li>Delivered 100+ end-to-end creative solutions, scaling from traditional design to AI-augmented full-stack dev.</li>
+            </ul>
+            
+            <div class="case-study">
+                <strong>Elliott AC (Re-Brand & SEO Strategy):</strong> Scaled lead volume beyond capacity, contributing to a 3× business valuation increase upon sale.
+            </div>
+            <div class="case-study">
+                <strong>AI Trading Journal:</strong> Full-stack RAG system with an AI psychological coach that identifies behavioral biases in real-time.
+            </div>
+            <div class="case-study">
+                <strong>NTXautowerks:</strong> Rebuilt 15 years of SEO ranking in under 3 days using a custom AI-powered automated workflow.
+            </div>
+        </div>
+
+        <div class="experience-item">
+            <div class="experience-header">
+                <span class="job-title">Spanish Translator and Interpreter</span>
+                <span class="dates">Mar 2025 – Present</span>
+            </div>
+            <ul>
+                <li>High-stakes interpretation for healthcare, legal, and education sectors with 100% confidentiality.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="experience-header">
+                <span class="job-title">Live-in Caregiver (Senior Care)</span>
+                <span class="dates">2019 – 2025</span>
+            </div>
+            <ul>
+                <li>24/7 dedicated care for dementia patient, demonstrating extreme reliability and crisis management.</li>
+            </ul>
+        </div>
+
+        <div class="experience-item">
+            <div class="experience-header">
+                <span class="job-title">Crowdsourcing Project Manager</span>
+                <span class="dates">2012 – 2019</span>
+            </div>
+            <div class="company">Invent Pro</div>
+            <ul>
+                <li>Managed cross-functional teams (designers, copywriters) for successful crowdfunding and branding campaigns.</li>
+            </ul>
+        </div>
+
+        <div class="section-title">Technical Proficiency</div>
+        <div class="tech-list">
+            <span class="tech-tag">Photoshop</span>
+            <span class="tech-tag">Illustrator</span>
+            <span class="tech-tag">InDesign</span>
+            <span class="tech-tag">Figma</span>
+            <span class="tech-tag">React</span>
+            <span class="tech-tag">Three.js</span>
+            <span class="tech-tag">Node.js</span>
+            <span class="tech-tag">Python</span>
+            <span class="tech-tag">OpenAI API</span>
+            <span class="tech-tag">LangChain</span>
+            <span class="tech-tag">RAG</span>
+        </div>
+
+        <div class="section-title">Education</div>
+        <div class="experience-header">
+            <span class="job-title">A.A.S. Multimedia Visual Communications</span>
+            <span class="dates">GPA: 3.8</span>
+        </div>
+        <div class="company">Brookhaven College, Texas</div>
+    </div>
+</body>
+</html>

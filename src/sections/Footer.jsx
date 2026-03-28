@@ -35,7 +35,7 @@ const Footer = () => {
               <span className="text-xs">✉️</span> haryn@yahoo.com
             </a>
             <a 
-              href="https://resume.haryn.us" 
+              href="/resume/resume.html" 
               target="_blank" 
               rel="noopener noreferrer"
               className="mt-2 inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white text-xs font-bold py-2 px-4 rounded-full transition-colors w-fit"
