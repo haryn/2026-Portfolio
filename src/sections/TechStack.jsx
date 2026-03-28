@@ -39,8 +39,8 @@ const TechStack = () => {
     <div id="skills" className="flex-center section-padding">
       <div className="w-full h-full md:px-10 px-5">
         <TitleHeader
-          title="My passion for creation will be your greatest asset"
-          sub="28 Years of Digital Mastery"
+          title="Force Multiplier Tech Stack"
+          sub="28 Years of Visual and Technical Mastery"
         />
         <div className="tech-grid">
           {/* Loop through the techStackIcons array and create a component for each item. 
