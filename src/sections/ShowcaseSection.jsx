@@ -211,12 +211,12 @@ const ShowcaseSection = () => {
                   <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Solution</span> {project.content.solution}</p>
                   <p><span className="font-bold text-blue-400 block uppercase text-[10px] tracking-wider mb-1">AI Accelerator</span> {project.content.accelerator}</p>
                 </div>
-                <div className="mt-auto pt-4 border-t border-white/5 flex justify-between items-center">
+                <div className="mt-auto pt-6 border-t border-white/5 flex flex-wrap items-center gap-3">
                    <a 
                     href={project.url} 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="text-white font-bold text-sm flex items-center gap-1 hover:text-blue-400 transition-colors"
+                    className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition-colors text-sm"
                   >
                     View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-3 h-3" />
                   </a>
@@ -224,9 +224,10 @@ const ShowcaseSection = () => {
                     href={project.github} 
                     target="_blank" 
                     rel="noopener noreferrer"
-                    className="text-white/40 hover:text-white transition-colors"
+                    className="bg-white/10 hover:bg-white/20 p-2.5 rounded-full transition-colors"
+                    title="View Code"
                   >
-                    <img src="/images/github.svg" alt="github" className="w-5 h-5 opacity-50 hover:opacity-100" />
+                    <img src="/images/github.svg" alt="github" className="w-4 h-4" />
                   </a>
                 </div>
               </div>
