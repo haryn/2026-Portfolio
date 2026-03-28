@@ -27,10 +27,10 @@ const words = [
 ];
 
 const counterItems = [
-  { value: 28, suffix: "+", label: "Years of Digital Mastery" },
-  { value: 500, suffix: "+", label: "Enterprise Projects Delivered" },
-  { value: 98, suffix: "%", label: "Client Retention Rate" },
-  { value: 47, suffix: "+", label: "AI Automation Systems Deployed" },
+  { value: 28, suffix: "+", label: "Years of Cross-Disciplinary Mastery" },
+  { value: 500, suffix: "+", label: "Enterprise-Scale Projects" },
+  { value: 98, suffix: "%", label: "Strategic Partner Retention" },
+  { value: 47, suffix: "+", label: "AI-Enhanced Systems Architected" },
 ];
 
 const logoIconsList = [
