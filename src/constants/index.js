@@ -108,18 +108,18 @@ const logoIconsList = [
 const abilities = [
   {
     imgPath: "/images/seo.png",
-    title: "Total Market Reach",
-    desc: "28 years of cross-disciplinary mastery: from pixel-perfect design systems to AI-powered automation pipelines. I don't just build websites—I engineer digital ecosystems that convert, scale, and dominate.",
+    title: "Creative Systems Architecture",
+    desc: "Synthesizing aesthetic mastery with technical logic. I engineer digital ecosystems that pair visionary design with intelligent automation, transforming static interfaces into scalable, high-performance assets.",
   },
   {
     imgPath: "/images/chat.png",
-    title: "Culturally-Sensitive Bilingual Interpretation",
-    desc: "Certified Spanish/English interpreter for medical/disability, immigration, educational, local government, and events. I excel at bringing linguistic precision: clean, accessible, and culturally aligned renditions.",
+    title: "Advanced AI Workflows",
+    desc: "Designing pipelines for automated mass production of digital products. Expert in programming via CLI with AI assistance and developing AI-enhanced applications through Google AI Studio and agentic systems.",
   },
   {
     imgPath: "/images/time.png",
-    title: "Frontier AI Innovation",
-    desc: "Pioneering next-gen AI multimedia automations: NLP-powered psycological journals, prosody-directed TTS pipelines, subliminal, subcounsious-reprograming, binural audio production, and website development/client onboarding workflows—all orchestrated through intelligent code.",
+    title: "Scalable Digital Solutions",
+    desc: "Architecting full-cycle product growth through technical mastery. Delivering high-fidelity brand foundations, database-driven applications, and integrated AI automation pipelines.",
   },
 ];
 
