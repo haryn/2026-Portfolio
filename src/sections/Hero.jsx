@@ -24,7 +24,7 @@ const Hero = () => {
         {/* LEFT: Hero Content */}
         <header className="flex flex-col justify-center w-full lg:w-1/2 z-10">
           <div className="flex flex-col gap-7">
-            <div className="hero-text">
+            <div className="hero-text pt-10">
               <h1>
                 Digital Mastery
                 <span className="slide">
@@ -42,7 +42,7 @@ const Hero = () => {
               </h1>
             </div>
 
-            <div className="flex flex-col gap-2 relative z-10">
+            <div className="flex flex-col gap-2 relative z-10 pt-5 pb-2">
               <h2 className="text-white-50 text-2xl font-bold font-generalsans">Designing AI-Enhanced Experiences</h2>
               <h3 className="text-white text-2xl font-bold font-generalsans">Graphic Designer | Frontend Developer | AI Workflow Architect</h3>
               <p className="text-white-50 italic md:text-xl pointer-events-none max-w-2xl">
@@ -52,7 +52,7 @@ const Hero = () => {
 
             <Button
               text="Explore Projects"
-              className="md:w-80 md:h-16 w-60 h-12"
+              className="md:w-80 md:h-16 w-60 h-12 my-8"
               id="counter"
             />
           </div>
