@@ -107,55 +107,94 @@ const TechStack = () => {
         </div>
 
         {/* Competitive Differentiation Matrix */}
-        <div className="mt-20 overflow-x-auto card-border rounded-2xl bg-black-100/30 backdrop-blur-sm">
-          <table className="w-full text-left border-collapse">
-            <thead>
-              <tr className="border-b border-white/10 bg-white/5">
-                <th className="p-6 text-blue-400 font-bold uppercase tracking-wider text-xs md:text-sm">Capability</th>
-                <th className="p-6 text-white/50 font-bold uppercase tracking-wider text-xs md:text-sm text-center">Standard Dev</th>
-                <th className="p-6 text-white/50 font-bold uppercase tracking-wider text-xs md:text-sm text-center">Standard Designer</th>
-                <th className="p-6 text-blue-500 font-bold uppercase tracking-wider text-xs md:text-sm text-center bg-blue-500/5">Haryn (Hybrid)</th>
-              </tr>
-            </thead>
-            <tbody className="text-white/80">
-              <tr className="border-b border-white/5 hover:bg-white/5 transition-colors text-sm md:text-base">
-                <td className="p-6 font-semibold">Pixel-perfect design execution</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-green-500">✓</td>
-                <td className="p-6 text-center text-green-500 bg-blue-500/5 font-bold">✓</td>
-              </tr>
-              <tr className="border-b border-white/5 hover:bg-white/5 transition-colors text-sm md:text-base">
-                <td className="p-6 font-semibold">Production-ready frontend code</td>
-                <td className="p-6 text-center text-green-500">✓</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-green-500 bg-blue-500/5 font-bold">✓</td>
-              </tr>
-              <tr className="border-b border-white/5 hover:bg-white/5 transition-colors text-sm md:text-base">
-                <td className="p-6 font-semibold">AI workflow automation</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-green-500 bg-blue-500/5 font-bold">✓</td>
-              </tr>
-              <tr className="border-b border-white/5 hover:bg-white/5 transition-colors text-sm md:text-base">
-                <td className="p-6 font-semibold">Brand identity systems</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-green-500">✓</td>
-                <td className="p-6 text-center text-green-500 bg-blue-500/5 font-bold">✓</td>
-              </tr>
-              <tr className="border-b border-white/5 hover:bg-white/5 transition-colors text-sm md:text-base">
-                <td className="p-6 font-semibold">SEO architecture</td>
-                <td className="p-6 text-center text-white/30">~</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-green-500 bg-blue-500/5 font-bold">✓</td>
-              </tr>
-              <tr className="hover:bg-white/5 transition-colors text-sm md:text-base">
-                <td className="p-6 font-semibold">AI-augmented development velocity</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-red-500/50">✗</td>
-                <td className="p-6 text-center text-green-500 bg-blue-500/5 font-bold">✓</td>
-              </tr>
-            </tbody>
-          </table>
+        <div className="mt-20">
+          <div className="text-center mb-12">
+            <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">Competitive Positioning</h3>
+            <p className="text-white-50 uppercase tracking-widest text-xs">Why hire a hybrid specialist?</p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            {/* Standard Dev */}
+            <div className="card-border rounded-3xl p-8 bg-black-100/20 flex flex-col opacity-60 hover:opacity-100 transition-opacity">
+              <h4 className="text-white-50 font-bold uppercase tracking-tighter text-sm mb-2">The Specialist</h4>
+              <p className="text-xl font-bold text-white mb-6">Standard Developer</p>
+              <ul className="space-y-4 mb-8 flex-grow">
+                <li className="flex items-center gap-3 text-white/70 text-sm">
+                  <span className="text-red-500">✗</span> Design Execution
+                </li>
+                <li className="flex items-center gap-3 text-green-500 text-sm font-semibold">
+                  <span>✓</span> Frontend Code
+                </li>
+                <li className="flex items-center gap-3 text-red-500 text-sm">
+                  <span>✗</span> AI Automation
+                </li>
+                <li className="flex items-center gap-3 text-red-500 text-sm">
+                  <span>✗</span> Brand Identity
+                </li>
+                <li className="flex items-center gap-3 text-white/40 text-sm italic">
+                  <span>~</span> SEO Architecture
+                </li>
+              </ul>
+              <div className="pt-6 border-t border-white/5 mt-auto">
+                <p className="text-xs text-white/30 italic">"Focuses on technical syntax over visual intent."</p>
+              </div>
+            </div>
+
+            {/* Haryn - Hybrid */}
+            <div className="card-border rounded-3xl p-8 bg-blue-600/10 border-blue-500/50 flex flex-col relative transform md:scale-105 z-10 shadow-2xl shadow-blue-500/10">
+              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-widest whitespace-nowrap">
+                The Force Multiplier
+              </div>
+              <h4 className="text-blue-400 font-bold uppercase tracking-tighter text-sm mb-2">The Hybrid</h4>
+              <p className="text-2xl font-black text-white mb-6">Haryn Murillo</p>
+              <ul className="space-y-5 mb-8 flex-grow">
+                <li className="flex items-center gap-3 text-green-500 font-bold">
+                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Pixel-Perfect Design
+                </li>
+                <li className="flex items-center gap-3 text-green-500 font-bold">
+                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Production-Ready Code
+                </li>
+                <li className="flex items-center gap-3 text-green-500 font-bold">
+                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> AI Workflow Automation
+                </li>
+                <li className="flex items-center gap-3 text-green-500 font-bold">
+                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Brand Identity Systems
+                </li>
+                <li className="flex items-center gap-3 text-green-500 font-bold">
+                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Strategic SEO & Marketing
+                </li>
+              </ul>
+              <div className="pt-6 border-t border-blue-500/20 mt-auto">
+                <p className="text-sm text-blue-400 font-bold italic">"Design-Thinking + Engineering Logic + AI Velocity."</p>
+              </div>
+            </div>
+
+            {/* Standard Designer */}
+            <div className="card-border rounded-3xl p-8 bg-black-100/20 flex flex-col opacity-60 hover:opacity-100 transition-opacity">
+              <h4 className="text-white-50 font-bold uppercase tracking-tighter text-sm mb-2">The Creative</h4>
+              <p className="text-xl font-bold text-white mb-6">Standard Designer</p>
+              <ul className="space-y-4 mb-8 flex-grow">
+                <li className="flex items-center gap-3 text-green-500 text-sm font-semibold">
+                  <span>✓</span> Design Execution
+                </li>
+                <li className="flex items-center gap-3 text-red-500 text-sm">
+                  <span>✗</span> Frontend Code
+                </li>
+                <li className="flex items-center gap-3 text-red-500 text-sm">
+                  <span>✗</span> AI Automation
+                </li>
+                <li className="flex items-center gap-3 text-green-500 text-sm font-semibold">
+                  <span>✓</span> Brand Identity
+                </li>
+                <li className="flex items-center gap-3 text-red-500 text-sm">
+                  <span>✗</span> SEO Architecture
+                </li>
+              </ul>
+              <div className="pt-6 border-t border-white/5 mt-auto">
+                <p className="text-xs text-white/30 italic">"Focuses on aesthetic form over functional scale."</p>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </div>
