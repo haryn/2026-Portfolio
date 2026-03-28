@@ -14,6 +14,7 @@ const ShowcaseSection = () => {
       image: "/images/elliot_ac.webp",
       bgColor: "bg-blue-900/20",
       url: "https://elliottac.com/",
+      github: "https://github.com/haryn",
       content: {
         challenge: "Local HVAC company needed a full identity overhaul with digital lead generation.",
         solution: "Complete brand identity system fused with high-performance SEO architecture.",
@@ -29,6 +30,7 @@ const ShowcaseSection = () => {
       image: "/images/mind_edge.webp",
       bgColor: "bg-[#FFEFDB]/10",
       url: "https://github.com/haryn/",
+      github: "https://github.com/haryn",
       content: {
         challenge: "Traders suffer from recurring psychological pitfalls and inconsistent journaling.",
         solution: "Full-stack web application with journaling, analytics, and RAG-based AI coach.",
@@ -44,6 +46,7 @@ const ShowcaseSection = () => {
       image: "/images/ntxautowerks.webp",
       bgColor: "bg-[#FFE7EB]/10",
       url: "https://ntxautowerks.com/",
+      github: "https://github.com/haryn",
       content: {
         challenge: "15-year client rebranded and moved, losing first-page Google ranking.",
         solution: "Full visual rebrand aligned to new identity and updated tech stack.",
@@ -59,6 +62,7 @@ const ShowcaseSection = () => {
       image: "/images/programing.webp",
       bgColor: "bg-green-900/10",
       url: "https://github.com/haryn/",
+      github: "https://github.com/haryn",
       content: {
         challenge: "Manual audiobook production is time-intensive and cost-prohibitive.",
         solution: "Multi-step content transformation pipeline with quality checkpoints.",
@@ -74,6 +78,7 @@ const ShowcaseSection = () => {
       image: "/images/drone.webp",
       bgColor: "bg-purple-900/10",
       url: "https://github.com/haryn/",
+      github: "https://github.com/haryn",
       content: {
         challenge: "Producing high-quality layered binaural audio for auto-suggestion at scale.",
         solution: "Framework combining scripting, frequency layering, and export automation.",
@@ -142,7 +147,7 @@ const ShowcaseSection = () => {
                     </div>
                   </div>
                 </div>
-                <div className="md:w-1/2 p-8 md:p-12 flex flex-col justify-center">
+                <div className="md:w-1/2 p-8 md:p-12 flex flex-col justify-center relative">
                   <h3 className="text-2xl md:text-3xl font-bold text-white mb-6">
                     {projects[0].title}
                   </h3>
@@ -151,14 +156,25 @@ const ShowcaseSection = () => {
                     <p><span className="font-bold text-white block">THE HYBRID SOLUTION:</span> {projects[0].content.solution}</p>
                     <p><span className="font-bold text-white block">STRATEGIC RESULT:</span> {projects[0].content.result}</p>
                   </div>
-                  <a 
-                    href={projects[0].url} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition-colors self-start"
-                  >
-                    View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-4 h-4" />
-                  </a>
+                  <div className="flex items-center gap-4">
+                    <a 
+                      href={projects[0].url} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition-colors self-start"
+                    >
+                      View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-4 h-4" />
+                    </a>
+                    <a 
+                      href={projects[0].github} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="bg-white/10 hover:bg-white/20 p-3 rounded-full transition-colors"
+                      title="View Code"
+                    >
+                      <img src="/images/github.svg" alt="github" className="w-6 h-6" />
+                    </a>
+                  </div>
                 </div>
               </div>
             </div>
@@ -205,12 +221,12 @@ const ShowcaseSection = () => {
                     View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-3 h-3" />
                   </a>
                   <a 
-                    href="https://github.com/haryn/" 
+                    href={project.github} 
                     target="_blank" 
                     rel="noopener noreferrer"
                     className="text-white/40 hover:text-white transition-colors"
                   >
-                    <img src="/images/code.svg" alt="code" className="w-5 h-5 opacity-50 hover:opacity-100" />
+                    <img src="/images/github.svg" alt="github" className="w-5 h-5 opacity-50 hover:opacity-100" />
                   </a>
                 </div>
               </div>

@@ -264,6 +264,11 @@ const socialImgs = [
     url: "https://resumes.indeed.com/search?q=Haryn+Murillo&nl=false&l=Arlington%2C+TX",
   },
   {
+    name: "github",
+    imgPath: "/images/github.svg",
+    url: "https://github.com/haryn",
+  },
+  {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
     url: "https://www.linkedin.com/in/haryn1980",
