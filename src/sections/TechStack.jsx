@@ -134,6 +134,9 @@ const TechStack = () => {
                 <li className="flex items-center gap-3 text-white/40 text-sm italic">
                   <span>~</span> SEO Architecture
                 </li>
+                <li className="flex items-center gap-3 text-red-500 text-sm">
+                  <span>✗</span> Hispanic Market Strategy
+                </li>
               </ul>
               <div className="pt-6 border-t border-white/5 mt-auto">
                 <p className="text-xs text-white/30 italic">"Focuses on technical syntax over visual intent."</p>
@@ -163,6 +166,9 @@ const TechStack = () => {
                 <li className="flex items-center gap-3 text-green-500 font-bold">
                   <img src="/images/star.png" className="w-4 h-4" alt="star" /> Strategic SEO & Marketing
                 </li>
+                <li className="flex items-center gap-3 text-green-500 font-bold">
+                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Hispanic Market Fluency
+                </li>
               </ul>
               <div className="pt-6 border-t border-blue-500/20 mt-auto">
                 <p className="text-sm text-blue-400 font-bold italic">"Design-Thinking + Engineering Logic + AI Velocity."</p>
@@ -188,6 +194,9 @@ const TechStack = () => {
                 </li>
                 <li className="flex items-center gap-3 text-red-500 text-sm">
                   <span>✗</span> SEO Architecture
+                </li>
+                <li className="flex items-center gap-3 text-white/40 text-sm italic">
+                  <span>~</span> Hispanic Market Strategy
                 </li>
               </ul>
               <div className="pt-6 border-t border-white/5 mt-auto">
