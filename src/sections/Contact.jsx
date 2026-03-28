@@ -117,7 +117,16 @@ const Contact = () => {
                   </p>
                 )}
 
-                <p className="text-white-50 text-sm mt-4 text-center">
+                <div className="mt-8 pt-8 border-t border-white/10 flex flex-col md:flex-row justify-center items-center gap-6 text-white/70">
+                  <a href="tel:+12149973944" className="flex items-center gap-2 hover:text-white transition-colors">
+                    <span className="text-blue-500">📞</span> +1 (214) 997-3944
+                  </a>
+                  <a href="mailto:haryn@yahoo.com" className="flex items-center gap-2 hover:text-white transition-colors">
+                    <span className="text-blue-500">✉️</span> haryn@yahoo.com
+                  </a>
+                </div>
+
+                <p className="text-white-50 text-sm mt-6 text-center">
                   🔒 Your data is never shared  • 🌐 Spanish support available
                 </p>
               </form>

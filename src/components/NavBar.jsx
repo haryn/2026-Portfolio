@@ -40,6 +40,10 @@ const NavBar = () => {
           </ul>
         </nav>
 
+        <div className="hidden lg:flex flex-col gap-0 items-end text-sm text-white/50 font-mono tracking-tight">
+          <a href="tel:+12149973944" className="hover:text-blue-400 transition-colors">+1 (214) 997-3944</a>
+        </div>
+
         <a href="#contact" className="contact-btn group">
           <div className="inner">
             <span>Contact me</span>

@@ -27,7 +27,15 @@ const Footer = () => {
 
       <div className="footer-container">
         <div className="flex flex-col justify-center">
-          <div className="text-white-50 text-sm flex gap-2">
+          <div className="flex flex-col gap-1 mb-4 md:mb-0">
+            <a href="tel:+12149973944" className="text-white-50 text-sm hover:text-white transition-colors flex items-center gap-2">
+              <span className="text-xs">📞</span> +1 (214) 997-3944
+            </a>
+            <a href="mailto:haryn@yahoo.com" className="text-white-50 text-sm hover:text-white transition-colors flex items-center gap-2">
+              <span className="text-xs">✉️</span> haryn@yahoo.com
+            </a>
+          </div>
+          <div className="text-white-50 text-sm flex gap-2 mt-2">
             <button 
               onClick={() => openModal("terms")} 
               className="hover:text-white transition-colors underline-offset-4 hover:underline"
