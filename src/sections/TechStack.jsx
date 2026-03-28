@@ -89,6 +89,22 @@ const TechStack = () => {
             </div>
           ))} */}
         </div>
+
+        {/* Differentiation FAQ */}
+        <div className="mt-24 grid grid-cols-1 md:grid-cols-2 gap-10">
+          <div className="flex flex-col gap-4 p-8 card-border rounded-2xl bg-black-100/50">
+            <h4 className="text-white text-xl font-bold">The "Jack of All Trades" Objection?</h4>
+            <p className="text-white-50 leading-relaxed">
+              In a crowded market, I stand out as a T-shaped professional. I don't just "do everything"—I cross-pollinate disciplines. I bridge the gap between creative intent and engineering execution, delivering outcomes that are measurable and forward-thinking.
+            </p>
+          </div>
+          <div className="flex flex-col gap-4 p-8 card-border rounded-2xl bg-black-100/50">
+            <h4 className="text-white text-xl font-bold">How do these skills cross-pollinate?</h4>
+            <p className="text-white-50 leading-relaxed">
+              I am the rare architect who can design a high-fidelity brand system one moment and hand-code a complex, AI-augmented automation pipeline the next. This synthesis ensures that your creative vision is never lost in technical translation.
+            </p>
+          </div>
+        </div>
       </div>
     </div>
   );
