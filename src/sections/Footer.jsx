@@ -1,24 +1,80 @@
+import { useState } from "react";
 import { socialImgs } from "../constants";
+import { legalContent } from "../constants/legal";
+import LegalModal from "../components/LegalModal";
 
 const Footer = () => {
+  const [isOpen, setIsOpen] = useState(false);
+  const [modalContent, setModalContent] = useState({ title: "", content: "" });
+
+  const openModal = (type) => {
+    setModalContent(legalContent[type]);
+    setIsOpen(true);
+  };
+
+  const closeModal = () => {
+    setIsOpen(false);
+  };
+
   return (
-    <footer className="footer">
+    <footer className="footer relative">
+      <LegalModal
+        isOpen={isOpen}
+        title={modalContent.title}
+        content={modalContent.content}
+        onClose={closeModal}
+      />
+
       <div className="footer-container">
         <div className="flex flex-col justify-center">
-          <p className="text-white-50 text-sm">Terms & Conditions | Privacy Policy | Accessibility Statement</p>
+          <div className="text-white-50 text-sm flex gap-2">
+            <button 
+              onClick={() => openModal("terms")} 
+              className="hover:text-white transition-colors underline-offset-4 hover:underline"
+            >
+              Terms & Conditions
+            </button>
+            <span>|</span>
+            <button 
+              onClick={() => openModal("privacy")} 
+              className="hover:text-white transition-colors underline-offset-4 hover:underline"
+            >
+              Privacy Policy
+            </button>
+            <span>|</span>
+            <button 
+              onClick={() => openModal("accessibility")} 
+              className="hover:text-white transition-colors underline-offset-4 hover:underline"
+            >
+              Accessibility Statement
+            </button>
+          </div>
         </div>
+
         <div className="socials">
           {socialImgs.map((socialImg, index) => (
-            <div key={index} className="icon group">
-              <img src={socialImg.imgPath} alt={socialImg.name} className="group-hover:opacity-80 transition-opacity" />
-            </div>
+            <a 
+              key={index} 
+              href={socialImg.url} 
+              target="_blank" 
+              rel="noopener noreferrer"
+              className="icon group"
+              aria-label={`Visit ${socialImg.name}`}
+            >
+              <img 
+                src={socialImg.imgPath} 
+                alt={socialImg.name} 
+                className="group-hover:opacity-80 transition-opacity w-full h-full object-contain" 
+              />
+            </a>
           ))}
         </div>
+
         <div className="flex flex-col justify-center">
           <p className="text-center md:text-end text-white-50">
-            © {new Date().getFullYear()} HARYN.US — All Rights Reserved.
+            © {new Date().getFullYear()} <img src="/images/logos/haryn_logo.webp" alt="HARYN.US Logo" style={{ height: '30px', display: 'inline-block', verticalAlign: 'middle', margin: '0 4px' }} /> — All Rights Reserved.
             <br />
-            <span className="text-xs">Engineered with React • Three.js • AI Automation</span>
+            <span className="text-xs opacity-70">Engineered with React • Three.js • AI Automation</span>
           </p>
         </div>
       </div>

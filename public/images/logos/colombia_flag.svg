@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 900 600">
+  <!-- Yellow stripe (top - 50%) -->
+  <rect width="900" height="300" fill="#FCD116"/>
+  
+  <!-- Blue stripe (middle - 25%) -->
+  <rect y="300" width="900" height="150" fill="#003893"/>
+  
+  <!-- Red stripe (bottom - 25%) -->
+  <rect y="450" width="900" height="150" fill="#CE1126"/>
+</svg>

@@ -7,6 +7,8 @@ import ContactExperience from "../components/models/contact/ContactExperience";
 const Contact = () => {
   const formRef = useRef(null);
   const [loading, setLoading] = useState(false);
+  const [success, setSuccess] = useState(false); // Add success state
+
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -20,7 +22,8 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setLoading(true); // Show loading state
+    setLoading(true);
+    setSuccess(false); // Reset success state
 
     try {
       await emailjs.sendForm(
@@ -30,12 +33,15 @@ const Contact = () => {
         import.meta.env.VITE_APP_EMAILJS_PUBLIC_KEY
       );
 
-      // Reset form and stop loading
       setForm({ name: "", email: "", message: "" });
+      setSuccess(true); // Show success message
+      
+      // Hide success message after 5 seconds
+      setTimeout(() => setSuccess(false), 5000); 
     } catch (error) {
-      console.error("EmailJS Error:", error); // Optional: show toast
+      console.error("EmailJS Error:", error);
     } finally {
-      setLoading(false); // Always stop loading, even on error
+      setLoading(false);
     }
   };
 
@@ -43,8 +49,8 @@ const Contact = () => {
     <section id="contact" className="flex-center section-padding">
       <div className="w-full h-full md:px-10 px-5">
         <TitleHeader
-          title="🤝 Let's Make Your Next Breakthrough"
-          sub="Have a vision? A challenge? An idea that needs marketing, visual impact, development, AI Automation? Let's talk."
+          title="Let's Create Your Next Breakthrough"
+          sub="Have a vision? An idea that needs marketing, marketing, development, or AI Automation? Let's talk."
         />
         <div className="grid-12-cols mt-16">
           <div className="xl:col-span-5">
@@ -62,42 +68,42 @@ const Contact = () => {
                     name="name"
                     value={form.name}
                     onChange={handleChange}
-                    placeholder="What should I call you? 👋"
+                    placeholder="Full Name"
                     required
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="email">Professional Email</label>
+                  <label htmlFor="email">Contact Email</label>
                   <input
                     type="email"
                     id="email"
                     name="email"
                     value={form.email}
                     onChange={handleChange}
-                    placeholder="Where should I send the proposal? ✉️"
+                    placeholder="Your Email Address"
                     required
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="message">Project Vision or Challenge</label>
+                  <label htmlFor="message">Project Vision</label>
                   <textarea
                     id="message"
                     name="message"
                     value={form.message}
                     onChange={handleChange}
-                    placeholder="Tell me what you're building—or what's holding you back... 🚀"
+                    placeholder="Project Details"
                     rows="5"
                     required
                   />
                 </div>
 
-                <button type="submit">
+                <button type="submit" disabled={loading}>
                   <div className="cta-button group">
                     <div className="bg-circle" />
                     <p className="text">
-                      {loading ? "⚡ Architecting Response..." : "🚀 Send My Vision →"}
+                      {loading ? "⚡ Transmitting..." : "Send Inquiry"}
                     </p>
                     <div className="arrow-wrapper">
                       <img src="/images/arrow-right.svg" alt="arrow" />
@@ -105,8 +111,14 @@ const Contact = () => {
                   </div>
                 </button>
 
+                {success && (
+                  <p className="text-green-400 text-center font-semibold mt-2">
+                    Message Sent! Thank you.
+                  </p>
+                )}
+
                 <p className="text-white-50 text-sm mt-4 text-center">
-                  🔒 Your data is never shared • 🤖 AI-enhanced response time • 🌐 Bilingual support available
+                  🔒 Your data is never shared  • 🌐 Spanish support available
                 </p>
               </form>
             </div>

@@ -403,21 +403,21 @@ section {
 .marquee-box {
   display: flex;
   align-items: center;
-  width: 200%;
-  height: 100%;
-  position: absolute;
-  overflow: hidden;
-  animation: marquee 60s linear infinite;
+  width: max-content;
+  animation: marquee 40s linear infinite;
 }
 .marquee-item {
-  float: left;
+  flex-shrink: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 @keyframes marquee {
   0% {
-    left: 0;
+    transform: translateX(0);
   }
   100% {
-    left: -100%;
+    transform: translateX(-50%);
   }
 }
 /* marquee end */

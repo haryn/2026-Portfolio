@@ -40,22 +40,18 @@ const Hero = () => {
                   </span>
                 </span>
               </h1>
-              <h1>Into AI-Powered</h1>
-              <h1>Automated Systems</h1>
             </div>
 
             <div className="flex flex-col gap-2 relative z-10">
-              <h2 className="text-white text-2xl font-bold font-generalsans">HARYN.US | Frontend/Backend Developer, Graphic/UX Designer,</h2><h2 className="text-white text-2xl font-bold font-generalsans"> Consultant, A.I. Multimedia Automations Architect</h2>
-              <p className="text-white-50 md:text-xl pointer-events-none max-w-2xl">
+              <h1 className="text-white-50 text-2xl font-bold font-generalsans">Into AI-Powered Automated Systems</h1>
+              <h3 className="text-white text-2xl font-bold font-generalsans">HARYN.US | Frontend/Backend Developer, Graphic/UX Designer,</h3><h3 className="text-white text-2xl font-bold font-generalsans"> Marketing Consultant, A.I. Multimedia Automation Architect</h3>
+              <p className="text-white-50 italic md:text-xl pointer-events-none max-w-2xl">
               Leveraging a 28-year foundation of multimedia design and internet startup consulting to backend and frontend development and AI driven automations.
-              </p>
-              <p className="text-white-100 italic md:text-lg mt-2 font-generalsans">
-                Code is the language. Precision is the currency. I engineer at the edge where design creativity meets artificial intelligence.
               </p>
             </div>
 
             <Button
-              text="Complete Package"
+              text="The Complete Package"
               className="md:w-80 md:h-16 w-60 h-12"
               id="counter"
             />
@@ -63,12 +59,15 @@ const Hero = () => {
         </header>
 
         {/* RIGHT: Background Visual */}
-        <div className="absolute right-0 top-15 z-0 h-full w-full lg:w-1/2 flex items-center justify-end pointer-events-none pt-20">
-            <img
-              src="/images/ai_automation.webp"
-              alt="AI Automation"
-              className="h-full w-full object-contain object-right-top drop-shadow-2xl opacity-80 lg:opacity-100"
-            />
+        <div className="absolute right-15 top-15 z-0 h-full w-full lg:w-1/3 flex items-center justify-end pointer-events-none pt-20">
+          <video
+            src="/images/hero_video.webm"
+            autoPlay
+            muted
+            loop
+            playsInline
+            className="h-full w-full object-contain object-right-top drop-shadow-2xl opacity-80 lg:opacity-100"
+          />
         </div>
       </div>
 

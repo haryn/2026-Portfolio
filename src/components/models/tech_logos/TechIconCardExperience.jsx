@@ -11,7 +11,7 @@ const TechIconCardExperience = ({ model }) => {
       scene.scene.traverse((child) => {
         if (child.isMesh) {
           if (child.name === "Object_5") {
-            child.material = new THREE.MeshStandardMaterial({ color: "white" });
+            child.material = new THREE.MeshStandardMaterial({ color: "gray" });
           }
         }
       });

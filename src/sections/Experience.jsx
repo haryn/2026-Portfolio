@@ -105,7 +105,7 @@ const Experience = () => {
             <div className="exp-card-wrapper">
                 <div className="xl:w-2/6 flex justify-center items-center">
                     <GlowCard showContent={false} className="slide-in-left w-4/5 md:w-5/4">
-                        <img src={experienceImages[0]} alt="consulting" className="w-full h-full object-contain" />
+                        <img src={experienceImages[0]} alt="Strategic Consulting and Start-up Advisory" className="w-full h-full object-contain" />
                     </GlowCard>
                 </div>
                 <div className="xl:w-4/6">
@@ -116,7 +116,7 @@ const Experience = () => {
                     </div>
                     <div className="flex items-center justify-start xl:pl-20 md:pl-10 pl-5 w-full">
                         <GlowCard showContent={false} className="slide-in-right w-2/3 md:w-1/2">
-                            <img src={experienceImages[1]} alt="design" className="w-full h-full object-contain" />
+                            <img src={experienceImages[1]} alt="High-end Graphic and UX Design" className="w-full h-full object-contain" />
                         </GlowCard>
                     </div>
                   </div>
@@ -128,7 +128,7 @@ const Experience = () => {
                 <div className="xl:w-2/6">
                   <GlowCard card={expCards[0]}>
                     <div>
-                      <img src={expCards[0].imgPath} alt="exp-img" />
+                      <img src={expCards[0].imgPath} alt={`Experience at ${expCards[0].title}`} />
                     </div>
                   </GlowCard>
                 </div>
@@ -140,7 +140,7 @@ const Experience = () => {
                     </div>
                     <div className="expText flex xl:gap-20 md:gap-10 gap-5 relative z-20">
                       <div className="timeline-logo">
-                        <img src={expCards[0].logoPath} alt="logo" />
+                        <img src={expCards[0].logoPath} alt={`${expCards[0].title} Logo`} />
                       </div>
                       <div>
                         <h1 className="font-semibold text-3xl">{expCards[0].title}</h1>
@@ -169,7 +169,7 @@ const Experience = () => {
             <div className="exp-card-wrapper">
                 <div className="xl:w-2/6 flex justify-center items-center">
                     <GlowCard showContent={false} className="slide-in-left w-5/4 md:w-5/4">
-                        <img src={experienceImages[2]} alt="programming" className="w-full h-full object-contain" />
+                        <img src={experienceImages[2]} alt="Full-Stack Development and Software Engineering" className="w-full h-full object-contain" />
                     </GlowCard>
                 </div>
                 <div className="xl:w-4/6">
@@ -180,7 +180,7 @@ const Experience = () => {
                     </div>
                     <div className="flex items-center justify-start xl:pl-20 md:pl-10 pl-5 w-full">
                         <GlowCard showContent={false} className="slide-in-right w-2/3 md:w-1/2">
-                            <img src={experienceImages[3]} alt="drone" className="w-full h-full object-contain" />
+                            <img src={experienceImages[3]} alt="Drone Cinematography and Visual Media" className="w-full h-full object-contain" />
                         </GlowCard>
                     </div>
                   </div>
@@ -192,7 +192,7 @@ const Experience = () => {
                 <div className="xl:w-2/6">
                   <GlowCard card={expCards[1]}>
                     <div>
-                      <img src={expCards[1].imgPath} alt="exp-img" />
+                      <img src={expCards[1].imgPath} alt={`Experience as ${expCards[1].title}`} />
                     </div>
                   </GlowCard>
                 </div>
@@ -204,7 +204,7 @@ const Experience = () => {
                     </div>
                     <div className="expText flex xl:gap-20 md:gap-10 gap-5 relative z-20">
                       <div className="timeline-logo">
-                        <img src={expCards[1].logoPath} alt="logo" />
+                        <img src={expCards[1].logoPath} alt={`${expCards[1].title} Logo`} />
                       </div>
                       <div>
                         <h1 className="font-semibold text-3xl">{expCards[1].title}</h1>
@@ -233,7 +233,7 @@ const Experience = () => {
              <div className="exp-card-wrapper timeline-card">
                 <div className="xl:w-2/6 flex justify-center items-center">
                     <GlowCard showContent={false} className="slide-in-left w-5/4 md:w-5/4">
-                        <img src={experienceImages[4]} alt="spanish_english" className="w-full h-full object-contain" />
+                        <img src={experienceImages[4]} alt="Certified Spanish/English Interpretation" className="w-full h-full object-contain" />
                     </GlowCard>
                 </div>
                 <div className="xl:w-4/6">
@@ -244,7 +244,7 @@ const Experience = () => {
                     </div>
                     <div className="expText flex xl:gap-20 md:gap-10 gap-5 relative z-20">
                       <div className="timeline-logo">
-                        <img src={expCards[2].logoPath} alt="logo" />
+                        <img src={expCards[2].logoPath} alt={`${expCards[2].title} Logo`} />
                       </div>
                       <div>
                         <h1 className="font-semibold text-3xl">{expCards[2].title}</h1>

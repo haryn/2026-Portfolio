@@ -116,8 +116,8 @@ const abilities = [
   },
   {
     imgPath: "/images/chat.png",
-    title: "Bilingual Precision Engineering",
-    desc: "Certified Spanish/English interpreter for medical/disability, immigration, educational, local government, and events. I bring the same linguistic precision to code: clean, accessible, and culturally aligned renditions.",
+    title: "Culturally-Sensitive Bilingual Interpretation",
+    desc: "Certified Spanish/English interpreter for medical/disability, immigration, educational, local government, and events. I excel at bringing linguistic precision: clean, accessible, and culturally aligned renditions.",
   },
   {
     imgPath: "/images/time.png",
@@ -136,16 +136,16 @@ const techStackImgs = [
     imgPath: "/images/logos/python.svg",
   },
   {
-    name: "3D Artist",
-    imgPath: "/images/logos/node.png",
+    name: "Digital Artist",
+    imgPath: "/images/logos/photoshop_logo.svg",
   },
   {
     name: "Brand Strategist",
-    imgPath: "/images/logos/three.png",
+    imgPath: "/images/logos/branding.png",
   },
   {
     name: "Bilingual",
-    imgPath: "/images/logos/git.svg",
+    imgPath: "/images/logos/colombia_flag.svg",
   },
 ];
 
@@ -163,30 +163,30 @@ const techStackIcons = [
     rotation: [0, 0, 0],
   },
   {
-    name: "3D Artist",
-    modelPath: "/models/node-transformed.glb",
-    scale: 5,
-    rotation: [0, -Math.PI / 2, 0],
+    name: "Digital Artist",
+    modelPath: "/models/photoshop_logo-transformed.glb",
+    scale: 0.03,
+    rotation: [0, 0, 0],
   },
   {
     name: "Brand Strategist",
-    modelPath: "/models/three.js-transformed.glb",
-    scale: 0.05,
+    modelPath: "/models/branding-transformed.glb",
+    scale: 0.06,
     rotation: [0, 0, 0],
   },
   {
     name: "Bilingual",
-    modelPath: "/models/git-svg-transformed.glb",
-    scale: 0.05,
-    rotation: [0, -Math.PI / 4, 0],
+    modelPath: "/models/colombia_flag-transformed.glb",
+    scale: 0.02,
+    rotation: [0, 0, 0],
   },
 ];
 
 const expCards = [
   {
     review: "Consolidating 28 years of elite enterprise mastery delivering digital transformation for global recognized brands, including JP Morgan, McDonald's, Chevrolet, and Capital One—bridging visionary design with high-performance engineering.",
-    imgPath: "/images/exp1.png",
-    logoPath: "/images/logo1.png",
+    imgPath: "/images/logos/capital_one.png",
+    logoPath: "/images/logos/h_logo.svg",
     title: "Principal Creative Technologist",
     date: "1998 - Present",
     responsibilities: [
@@ -198,8 +198,8 @@ const expCards = [
   },
   {
     review: "Pioneering verticals at the intersection of AI, psychology, and multimedia: building intelligent systems that understand human behavior and automate creative workflows.",
-    imgPath: "/images/exp2.png",
-    logoPath: "/images/logo2.png",
+    imgPath: "/images/logos/vianet.png",
+    logoPath: "/images/logos/f_logo.svg",
     title: "Frontier AI Designer & Multimedia Systems Architect",
     date: "2020 - Present",
     responsibilities: [
@@ -211,8 +211,8 @@ const expCards = [
   },
   {
     review: "Bridging communication gaps in high-stakes environments with precision, neutrality, and cultural fluency.",
-    imgPath: "/images/exp3.png",
-    logoPath: "/images/logo3.png",
+    imgPath: "/images/logos/vianet.png",
+    logoPath: "/images/logos/m_logo.svg",
     title: "Spanish/English Interpreter",
     date: "2025 - Present",
     responsibilities: [
@@ -264,11 +264,12 @@ const socialImgs = [
   {
     name: "Indeed",
     imgPath: "/images/indeed.png",
+    url: "https://resumes.indeed.com/search?q=Haryn+Murillo&nl=false&l=Arlington%2C+TX",
   },
-
   {
     name: "linkedin",
     imgPath: "/images/linkedin.png",
+    url: "https://www.linkedin.com/in/haryn1980",
   },
 ];
 

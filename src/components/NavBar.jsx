@@ -25,9 +25,7 @@ const NavBar = () => {
   return (
     <header className={`navbar ${scrolled ? "scrolled" : "not-scrolled"}`}>
       <div className="inner">
-        <a href="#hero" className="logo">
-          HARYN.US
-        </a>
+        <a href="#hero" className="logo"><img src="/images/logos/haryn_logo.webp" alt="HARYN.US Logo" style={{ height: '70px' }} /></a>
 
         <nav className="desktop">
           <ul>

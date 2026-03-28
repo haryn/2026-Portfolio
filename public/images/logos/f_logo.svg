@@ -1,0 +1,139 @@
+<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <defs>
+    <!-- Darker gradient for H letter with purple tones -->
+    <linearGradient id="hGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a0a2e;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#2d1b4e;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#3d2066;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#4a2675;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#5c2d8a;stop-opacity:1" />
+    </linearGradient>
+    
+    <!-- Edge bevel highlight gradient -->
+    <linearGradient id="bevelHighlight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#c77dff;stop-opacity:0.8" />
+      <stop offset="50%" style="stop-color:#e0aaff;stop-opacity:0.4" />
+      <stop offset="100%" style="stop-color:#9d4edd;stop-opacity:0.6" />
+    </linearGradient>
+    
+    <!-- Edge bevel shadow gradient -->
+    <linearGradient id="bevelShadow" x1="100%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#1a0a2e;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#2d1b4e;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#100520;stop-opacity:0.8" />
+    </linearGradient>
+    
+    <!-- Soft light purple glow filter -->
+    <filter id="purpleGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="5" result="blur1" />
+      <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur2" />
+        <feMergeNode in="blur1" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <!-- Outer soft glow -->
+    <filter id="softOuterGlow" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="blur" />
+      <feFlood flood-color="#c77dff" flood-opacity="0.35" result="color" />
+      <feComposite in="color" in2="blur" operator="in" result="glow" />
+      <feMerge>
+        <feMergeNode in="glow" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    
+    <!-- Reflection gradient - fades out halfway -->
+    <linearGradient id="reflectionGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#c77dff;stop-opacity:0.35" />
+      <stop offset="50%" style="stop-color:#c77dff;stop-opacity:0.15" />
+      <stop offset="100%" style="stop-color:#5c2d8a;stop-opacity:0" />
+    </linearGradient>
+    
+    <!-- Clip path for half reflection fade -->
+    <clipPath id="reflectionClip">
+      <rect x="0" y="230" width="400" height="170" />
+    </clipPath>
+    
+    <!-- Gradient mask for reflection fade -->
+    <linearGradient id="fadeMask" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background - Pure black -->
+  <rect width="400" height="400" fill="#050505" />
+  
+  <!-- Main H Letter - Zoomed in much closer -->
+  <g filter="url(#purpleGlow), url(#softOuterGlow)">
+    <!-- Base H shape (darker) -->
+    <text x="200" y="255" 
+          font-family="'Segoe UI', 'Arial Black', sans-serif" 
+          font-size="280" 
+          font-weight="900" 
+          fill="url(#hGradient)" 
+          text-anchor="middle"
+          style="letter-spacing: -8px;">F</text>
+    
+    <!-- Edge bevel highlight (top-left edges) -->
+    <text x="200" y="255" 
+          font-family="'Segoe UI', 'Arial Black', sans-serif" 
+          font-size="280" 
+          font-weight="900" 
+          fill="none"
+          stroke="url(#bevelHighlight)" 
+          stroke-width="2.5"
+          text-anchor="middle"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          style="letter-spacing: -8px;">F</text>
+    
+    <!-- Edge bevel shadow (bottom-right edges) -->
+    <text x="203" y="258" 
+          font-family="'Segoe UI', 'Arial Black', sans-serif" 
+          font-size="280" 
+          font-weight="900" 
+          fill="none"
+          stroke="url(#bevelShadow)" 
+          stroke-width="4"
+          text-anchor="middle"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          opacity="0.6"
+          style="letter-spacing: -8px;">F</text>
+    
+    <!-- Inner glow outline -->
+    <text x="200" y="255" 
+          font-family="'Segoe UI', 'Arial Black', sans-serif" 
+          font-size="280" 
+          font-weight="900" 
+          fill="none"
+          stroke="#c77dff" 
+          stroke-width="1.5"
+          text-anchor="middle"
+          opacity="0.35"
+          style="letter-spacing: -8px;">F</text>
+  </g>
+  
+  <!-- H Letter Reflection - Half visible, fades out -->
+  <g clip-path="url(#reflectionClip)" opacity="0.4">
+    <text x="200" y="255" 
+          font-family="'Segoe UI', 'Arial Black', sans-serif" 
+          font-size="280" 
+          font-weight="900" 
+          fill="url(#reflectionGradient)" 
+          text-anchor="middle"
+          transform="scale(1, -1) translate(0, -510)"
+          style="letter-spacing: -8px;">F</text>
+  </g>
+  
+  <!-- Subtle floor gradient for reflection surface -->
+  <linearGradient id="floorGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+    <stop offset="0%" style="stop-color:#1a0a2e;stop-opacity:0.2" />
+    <stop offset="100%" style="stop-color:#050505;stop-opacity:0" />
+  </linearGradient>
+  <rect x="0" y="230" width="400" height="170" fill="url(#floorGradient)" />
+</svg>
