@@ -18,15 +18,12 @@ const navLinks = [
 ];
 
 const words = [
-  { text: "AI Multimedia" },
-  { text: "Vibe Power-Coder" },
-  { text: "UX/Visual" },
-  { text: "Full-Stack" },
-  { text: "Web3 & DApp" },
-  { text: "Drone Cinematographer" },
-  { text: "Spanish Interpreter" },
-  { text: "Start-up Consultant" },
-  { text: "Online Marketing" },
+  { text: "Frontend Specialist" },
+  { text: "Brand Architect" },
+  { text: "Workflow Engineer" },
+  { text: "AI/UI/UX" },
+  { text: "Product Strategist" },
+  { text: "Graphic Designer" },
 ];
 
 const counterItems = [
