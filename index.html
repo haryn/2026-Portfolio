@@ -36,31 +36,79 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Haryn Murillo",
-      "url": "https://haryn.us",
-      "telephone": "+1-214-997-3944",
-      "email": "haryn@yahoo.com",
-      "jobTitle": "Principal Creative Technologist & AI Architect",
-      "description": "28 years of visual communications, web development, and AI engineering expertise.",
-      "sameAs": [
-        "https://www.linkedin.com/in/haryn1980",
-        "https://resumes.indeed.com/search?q=Haryn+Murillo&nl=false&l=Arlington%2C+TX"
-      ],
-      "knowsAbout": [
-        "Web Development",
-        "AI Automation",
-        "Graphic Design",
-        "UX Design",
-        "Three.js",
-        "React"
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Arlington",
-        "addressRegion": "TX",
-        "addressCountry": "US"
-      }
+      "@graph": [
+        {
+          "@type": "Person",
+          "@id": "https://portfolio.haryn.us/#person",
+          "name": "Haryn Murillo",
+          "givenName": "Haryn",
+          "familyName": "Murillo",
+          "url": "https://portfolio.haryn.us",
+          "telephone": "+1-214-997-3944",
+          "email": "haryn@yahoo.com",
+          "jobTitle": "Graphic Designer & AI Frontend Developer",
+          "description": "Principal Creative Technologist delivering AI-augmented workflows for web development and branding.",
+          "image": "https://portfolio.haryn.us/images/haryn-portrait.webp",
+          "sameAs": [
+            "https://www.linkedin.com/in/haryn1980",
+            "https://github.com/haryn/"
+          ],
+          "knowsAbout": [
+            "React Development",
+            "Three.js 3D Graphics",
+            "AI Automation",
+            "Full-Stack Development",
+            "UI/UX Design",
+            "Tailwind CSS",
+            "GSAP Animation",
+            "AI Workflow Design",
+            "Agentic Workflow Systems",
+            "Node.js",
+            "Python",
+            "AI-CLI Programming",
+            "Brand Identity Design",
+            "SEO",
+            "Online Marketing Consulting"
+          ],
+          "knowsLanguage": ["English", "Spanish"],
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Arlington",
+            "addressRegion": "TX",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://portfolio.haryn.us/#website",
+          "url": "https://portfolio.haryn.us",
+          "name": "Haryn Murillo Portfolio",
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "ProfessionalService",
+          "@id": "https://haryn.us/#service",
+          "name": "Haryn Murillo Design & Development",
+          "provider": { "@id": "https://portfolio.haryn.us/#person" },
+          "serviceType": [
+            "AI-Enhanced Web Development",
+            "Marketing and Branding Consulting",
+            "Graphic Design",
+            "Frontend Development",
+            "AI Workflow Automation"
+          ],
+          "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+              "@type": "GeoCoordinates",
+              "latitude": "32.7767",
+              "longitude": "-96.7970"
+            },
+            "geoRadius": "100 mi"
+          },
+          "priceRange": "$1,000 - $60,000"
+        }
+      ]
     }
     </script>
   </head>
