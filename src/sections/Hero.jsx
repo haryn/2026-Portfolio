@@ -17,7 +17,7 @@ const Hero = () => {
   return (
     <section id="hero" className="relative overflow-hidden min-h-screen w-full">
       <div className="absolute top-0 left-0 z-0 w-full h-full pointer-events-none">
-        <img src="/images/bg.png" alt="" className="w-full h-full object-cover opacity-30" />
+        <img src="/images/bg.webp" alt="" className="w-full h-full object-cover opacity-30" />
       </div>
 
       <div className="w-full h-full flex flex-col justify-center pt-32 pb-20 px-5 md:px-10 lg:px-20 relative z-10">

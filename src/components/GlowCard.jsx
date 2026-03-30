@@ -45,7 +45,7 @@ const GlowCard = ({
             {Array.from({ length: 5 }, (_, i) => (
               <img
                 key={i}
-                src="/images/star.png"
+                src="/images/star.webp"
                 alt="star"
                 className="size-5"
               />

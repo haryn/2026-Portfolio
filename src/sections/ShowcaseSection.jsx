@@ -27,7 +27,7 @@ const ShowcaseSection = () => {
     },
     {
       title: "AI Trading Journal & Coaching Platform",
-      image: "/images/ai-trading-coach.png",
+      image: "/images/ai-trading-coach.webp",
       bgColor: "bg-[#FFEFDB]/10",
       url: "https://github.com/haryn/",
       github: "https://github.com/haryn",
@@ -59,7 +59,7 @@ const ShowcaseSection = () => {
     },
     {
       title: "Automated Ebook-to-Audiobook Pipeline",
-      image: "/images/ebook-audiobook.png",
+      image: "/images/ebook-audiobook.webp",
       bgColor: "bg-green-900/10",
       url: "https://github.com/haryn/",
       github: "https://github.com/haryn",
@@ -75,7 +75,7 @@ const ShowcaseSection = () => {
     },
     {
       title: "AI-Produced Binaural Audio Series",
-      image: "/images/binaural-programming.png",
+      image: "/images/binaural-programming.webp",
       bgColor: "bg-purple-900/10",
       url: "https://github.com/haryn/",
       github: "https://github.com/haryn",
@@ -210,6 +210,11 @@ const ShowcaseSection = () => {
                   <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Challenge</span> {project.content.challenge}</p>
                   <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Solution</span> {project.content.solution}</p>
                   <p><span className="font-bold text-blue-400 block uppercase text-[10px] tracking-wider mb-1">AI Accelerator</span> {project.content.accelerator}</p>
+                  {project.content.promotion && (
+                    <p className="bg-blue-500/20 text-blue-300 p-2 rounded-lg border border-blue-500/30 font-bold text-xs mt-4 animate-pulse">
+                      {project.content.promotion}
+                    </p>
+                  )}
                 </div>
                 <div className="mt-auto pt-6 border-t border-white/5 flex flex-wrap items-center gap-3">
                    <a 

@@ -152,22 +152,22 @@ const TechStack = () => {
               <p className="text-2xl font-black text-white mb-6">Haryn Murillo</p>
               <ul className="space-y-5 mb-8 flex-grow">
                 <li className="flex items-center gap-3 text-green-500 font-bold">
-                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Pixel-Perfect Design
+                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Pixel-Perfect Design
                 </li>
                 <li className="flex items-center gap-3 text-green-500 font-bold">
-                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Production-Ready Code
+                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Production-Ready Code
                 </li>
                 <li className="flex items-center gap-3 text-green-500 font-bold">
-                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> AI Workflow Automation
+                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> AI Workflow Automation
                 </li>
                 <li className="flex items-center gap-3 text-green-500 font-bold">
-                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Brand Identity Systems
+                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Brand Identity Systems
                 </li>
                 <li className="flex items-center gap-3 text-green-500 font-bold">
-                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Strategic SEO & Marketing
+                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Strategic SEO & Marketing
                 </li>
                 <li className="flex items-center gap-3 text-green-500 font-bold">
-                  <img src="/images/star.png" className="w-4 h-4" alt="star" /> Hispanic Market Fluency
+                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Hispanic Market Fluency
                 </li>
               </ul>
               <div className="pt-6 border-t border-blue-500/20 mt-auto">
