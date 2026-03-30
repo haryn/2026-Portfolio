@@ -3,24 +3,25 @@ import { useState, useEffect } from "react";
 import { navLinks } from "../constants";
 
 const NavBar = () => {
-  // track if the user has scrolled down the page
   const [scrolled, setScrolled] = useState(false);
+  const [isDropdownOpen, setIsDropdownOpen] = useState(false);
 
   useEffect(() => {
-    // create an event listener for when the user scrolls
     const handleScroll = () => {
-      // check if the user has scrolled down at least 10px
-      // if so, set the state to true
       const isScrolled = window.scrollY > 10;
       setScrolled(isScrolled);
     };
 
-    // add the event listener to the window
     window.addEventListener("scroll", handleScroll);
-
-    // cleanup the event listener when the component is unmounted
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
+
+  const experienceLinks = [
+    { name: "Skills", link: "#skills" },
+    { name: "Clients", link: "#logo-showcase" },
+    { name: "Industries", link: "#abilities" },
+    { name: "Force Multiplier", link: "#competitive-positioning" },
+  ];
 
   return (
     <header className={`navbar ${scrolled ? "scrolled" : "not-scrolled"}`}>
@@ -30,12 +31,37 @@ const NavBar = () => {
         <nav className="desktop">
           <ul>
             {navLinks.map(({ link, name }) => (
-              <li key={name} className="group">
-                <a href={link}>
-                  <span>{name}</span>
-                  <span className="underline" />
-                </a>
-              </li>
+              name === "EXPERIENCE" ? (
+                <li 
+                  key={name} 
+                  className="group relative"
+                  onMouseEnter={() => setIsDropdownOpen(true)}
+                  onMouseLeave={() => setIsDropdownOpen(false)}
+                >
+                  <a href={link}>
+                    <span>{name}</span>
+                    <span className="underline" />
+                  </a>
+                  {isDropdownOpen && (
+                    <ul className="absolute top-full left-0 bg-black-100/80 backdrop-blur-sm rounded-md shadow-lg py-2">
+                      {experienceLinks.map(({ link, name }) => (
+                        <li key={name} className="group">
+                          <a href={link} className="px-4 py-2 block text-white hover:text-blue-400">
+                            {name}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
+                </li>
+              ) : (
+                <li key={name} className="group">
+                  <a href={link}>
+                    <span>{name}</span>
+                    <span className="underline" />
+                  </a>
+                </li>
+              )
             ))}
           </ul>
         </nav>

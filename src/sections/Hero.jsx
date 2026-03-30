@@ -55,19 +55,37 @@ const Hero = () => {
               className="md:w-80 md:h-16 w-60 h-12 my-8"
               id="counter"
             />
+
+            {/* Mobile Video Visual */}
+            <div className="lg:hidden w-full aspect-video rounded-xl overflow-hidden mb-10 border border-white/10 shadow-2xl bg-black/20">
+              <iframe
+                width="100%"
+                height="100%"
+                src="https://www.youtube.com/embed/Zz9xRr2AA00?autoplay=1&mute=1&loop=1&playlist=Zz9xRr2AA00&controls=0&showinfo=0&rel=0&modestbranding=1"
+                title="Haryn Murillo Portfolio"
+                frameBorder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                className="opacity-80"
+              />
+            </div>
           </div>
         </header>
 
-        {/* RIGHT: Background Visual */}
-        <div className="absolute right-15 top-15 z-0 h-full w-full lg:w-1/3 flex items-center justify-end pointer-events-none pt-20">
-          <video
-            src="/images/hero_video.webm"
-            autoPlay
-            muted
-            loop
-            playsInline
-            className="h-full w-full object-contain object-right-top drop-shadow-2xl opacity-80 lg:opacity-100"
-          />
+        {/* RIGHT: Background Visual (Desktop) */}
+        <div className="absolute right-15 top-15 z-0 h-full w-full lg:w-1/3 hidden lg:flex items-center justify-end pointer-events-none pt-20">
+          <div className="w-full aspect-video lg:aspect-square rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-black/20 backdrop-blur-sm">
+            <iframe
+              width="100%"
+              height="100%"
+              src="https://www.youtube.com/embed/Zz9xRr2AA00?autoplay=1&mute=1&loop=1&playlist=Zz9xRr2AA00&controls=0&showinfo=0&rel=0&modestbranding=1"
+              title="Haryn Murillo Portfolio"
+              frameBorder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowFullScreen
+              className="scale-150 pointer-events-none"
+            />
+          </div>
         </div>
       </div>
 

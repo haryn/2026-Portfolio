@@ -35,22 +35,10 @@ const counterItems = [
 
 const logoIconsList = [
   {
-    imgPath: "/images/logos/jp_morgan.webp",
-  },
-  {
-    imgPath: "/images/logos/capital_one.webp",
-  },
-  {
-    imgPath: "/images/logos/mc_donalds.webp",
-  },
-  {
     imgPath: "/images/logos/nortel_networks.webp",
   },
   {
     imgPath: "/images/logos/chevrolet.webp",
-  },
-  {
-    imgPath: "/images/logos/free_draw.webp",
   },
   {
     imgPath: "/images/logos/fujitsu.webp",
@@ -59,43 +47,19 @@ const logoIconsList = [
     imgPath: "/images/logos/criterion.webp",
   },
   {
-    imgPath: "/images/logos/maxitech.webp",
-  },
-  {
     imgPath: "/images/logos/insured2go.webp",
   },
   {
     imgPath: "/images/logos/starbucks.webp",
   },
   {
-    imgPath: "/images/logos/sonic.webp",
-  },
-  {
-    imgPath: "/images/logos/ihop.webp",
-  },
-  {
-    imgPath: "/images/logos/macromedia.webp",
-  },
-  {
     imgPath: "/images/logos/chase.webp",
-  },
-  {
-    imgPath: "/images/logos/speed_zone.webp",
-  },
-  {
-    imgPath: "/images/logos/job_com.webp",
-  },
-  {
-    imgPath: "/images/logos/pint_logic.webp",
   },
   {
     imgPath: "/images/logos/go2trade.webp",
   },
   {
     imgPath: "/images/logos/quilt_pro.webp",
-  },
-  {
-    imgPath: "/images/logos/mergecor.webp",
   },
   {
     imgPath: "/images/logos/vianet.webp",

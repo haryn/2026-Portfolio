@@ -3,31 +3,31 @@ import { Canvas } from "@react-three/fiber";
 import { Suspense } from "react";
 import { useMediaQuery } from "react-responsive";
 
-import { Room } from "../hero_models/Room";
-import HeroLights from "../hero_models/HeroLights";
+import { ArPunk } from "./Ar-punk";
 
 const ContactExperience = () => {
   const isMobile = useMediaQuery({ query: "(max-width: 768px)" });
 
   return (
-    <Canvas shadows camera={{ position: [0, 3, 7], fov: 45 }}>
+    <Canvas shadows camera={{ position: [0, 0, 5], fov: 45 }}>
       {/* deep blue ambient from Hero */}
-      <ambientLight intensity={0.2} color="#1a1a40" />
+      <ambientLight intensity={0.5} color="#1a1a40" />
+      <pointLight position={[10, 10, 10]} intensity={1.5} />
+      <spotLight position={[-10, 10, 10]} angle={0.15} penumbra={1} intensity={1} />
 
       <OrbitControls
-        enableZoom={false}
-        minPolarAngle={Math.PI / 5}
-        maxPolarAngle={Math.PI / 2}
+        enableZoom={true}
+        minPolarAngle={0}
+        maxPolarAngle={Math.PI}
       />
 
       <Suspense fallback={null}>
-        <HeroLights />
         <group
-          scale={isMobile ? 0.7 : 1}
-          position={[0, -3.5, 0]}
-          rotation={[0, -Math.PI / 4, 0]}
+          scale={isMobile ? 1.5 : 2.5}
+          position={[0, 0, 0]}
+          rotation={[0, 0, 0]}
         >
-          <Room />
+          <ArPunk />
         </group>
       </Suspense>
     </Canvas>
