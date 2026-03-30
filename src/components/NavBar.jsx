@@ -26,7 +26,7 @@ const NavBar = () => {
   return (
     <header className={`navbar ${scrolled ? "scrolled" : "not-scrolled"}`}>
       <div className="inner">
-        <div className="lg:hidden">
+        <div className="xl:hidden">
           <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
             <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16m-7 6h7"></path>
@@ -74,7 +74,7 @@ const NavBar = () => {
           </ul>
         </nav>
 
-        <div className="hidden lg:flex flex-col gap-0 items-end text-sm text-white/50 font-mono tracking-tight mr-4">
+        <div className="hidden xl:flex flex-col gap-0 items-end text-sm text-white/50 font-mono tracking-tight mr-4">
           <a href="tel:+12149973944" className="hover:text-blue-400 transition-colors">+1 (214) 997-3944</a>
         </div>
 
