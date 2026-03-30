@@ -61,10 +61,10 @@ const Hero = () => {
               <iframe
                 width="100%"
                 height="100%"
-                src="https://www.youtube.com/embed/Zz9xRr2AA00?autoplay=1&mute=1&loop=1&playlist=Zz9xRr2AA00&controls=0&showinfo=0&rel=0&modestbranding=1"
+                src="https://www.youtube.com/embed/Zz9xRr2AA00?si=8lx5Sr39RTYIFikF"
                 title="Haryn Murillo Portfolio"
                 frameBorder="0"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowFullScreen
                 className="opacity-80"
               />
@@ -73,17 +73,17 @@ const Hero = () => {
         </header>
 
         {/* RIGHT: Background Visual (Desktop) */}
-        <div className="absolute right-15 top-15 z-0 h-full w-full lg:w-1/3 hidden lg:flex items-center justify-end pointer-events-none pt-20">
+        <div className="absolute right-15 top-15 z-0 h-full w-full lg:w-1/3 hidden lg:flex items-center justify-end pt-20">
           <div className="w-full aspect-video lg:aspect-square rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-black/20 backdrop-blur-sm">
             <iframe
               width="100%"
               height="100%"
-              src="https://www.youtube.com/embed/Zz9xRr2AA00?autoplay=1&mute=1&loop=1&playlist=Zz9xRr2AA00&controls=0&showinfo=0&rel=0&modestbranding=1"
+              src="https://www.youtube.com/embed/Zz9xRr2AA00?si=8lx5Sr39RTYIFikF"
               title="Haryn Murillo Portfolio"
               frameBorder="0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
               allowFullScreen
-              className="scale-150 pointer-events-none"
+              className="scale-150"
             />
           </div>
         </div>

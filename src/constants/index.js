@@ -8,10 +8,6 @@ const navLinks = [
     link: "#experience",
   },
   {
-    name: "SKILLS",
-    link: "#skills",
-  },
-  {
     name: "TESTIMONIALS",
     link: "#testimonials",
   },

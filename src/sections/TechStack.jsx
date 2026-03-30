@@ -72,7 +72,7 @@ const TechStack = () => {
         </div>
 
         {/* Competitive Differentiation Matrix */}
-        <div className="mt-20">
+        <div id="competitive-positioning" className="mt-20">
           <div className="text-center mb-12">
             <h3 className="text-2xl md:text-3xl font-bold text-white mb-4">Competitive Positioning</h3>
             <p className="text-white-50 uppercase tracking-widest text-xs">Why hire a hybrid specialist?</p>
@@ -85,21 +85,21 @@ const TechStack = () => {
               <p className="text-xl font-bold text-white mb-6">Standard Developer</p>
               <ul className="space-y-4 mb-8 flex-grow">
                 <li className="flex items-center gap-3 text-white/70 text-sm">
-                  <span className="text-pink-500">✗</span> Design Execution
+                  <span className="text-pink-300">✗</span> Design Execution
                 </li>
-                <li className="flex items-center gap-3 text-blue-400 text-sm font-semibold">
+                <li className="flex items-center gap-3 text-cyan-400 text-sm font-semibold">
                   <span>✓</span> Frontend Code
                 </li>
-                <li className="flex items-center gap-3 text-pink-500 text-sm">
+                <li className="flex items-center gap-3 text-pink-300 text-sm">
                   <span>✗</span> AI Automation
                 </li>
-                <li className="flex items-center gap-3 text-pink-500 text-sm">
+                <li className="flex items-center gap-3 text-pink-300 text-sm">
                   <span>✗</span> Brand Identity
                 </li>
                 <li className="flex items-center gap-3 text-white/40 text-sm italic">
                   <span>~</span> SEO Architecture
                 </li>
-                <li className="flex items-center gap-3 text-pink-500 text-sm">
+                <li className="flex items-center gap-3 text-pink-300 text-sm">
                   <span>✗</span> Hispanic Market Strategy
                 </li>
               </ul>
@@ -109,34 +109,34 @@ const TechStack = () => {
             </GlowCard>
 
             {/* Haryn - Hybrid */}
-            <GlowCard glow afterClassName="from-blue-500 to-purple-500" className="transform md:scale-105 z-10">
-              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-widest whitespace-nowrap">
+            <GlowCard glow afterClassName="from-cyan-500 to-purple-500" className="transform md:scale-105 z-10">
+              <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-cyan-600 text-white text-[10px] font-black px-4 py-1 rounded-full uppercase tracking-widest whitespace-nowrap">
                 The Force Multiplier
               </div>
-              <h4 className="text-blue-400 font-bold uppercase tracking-tighter text-sm mb-2">The Hybrid</h4>
+              <h4 className="text-cyan-400 font-bold uppercase tracking-tighter text-sm mb-2">The Hybrid</h4>
               <p className="text-2xl font-black text-white mb-6">Haryn Murillo</p>
               <ul className="space-y-5 mb-8 flex-grow">
-                <li className="flex items-center gap-3 text-blue-400 font-bold">
-                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Pixel-Perfect Design
+                <li className="flex items-center gap-3 text-cyan-400 font-bold">
+                  <img src="/images/gold-star.webp" className="w-4 h-4" alt="star" /> Pixel-Perfect Design
                 </li>
-                <li className="flex items-center gap-3 text-blue-400 font-bold">
-                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Production-Ready Code
+                <li className="flex items-center gap-3 text-cyan-400 font-bold">
+                  <img src="/images/gold-star.webp" className="w-4 h-4" alt="star" /> Production-Ready Code
                 </li>
-                <li className="flex items-center gap-3 text-blue-400 font-bold">
-                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> AI Workflow Automation
+                <li className="flex items-center gap-3 text-cyan-400 font-bold">
+                  <img src="/images/gold-star.webp" className="w-4 h-4" alt="star" /> AI Workflow Automation
                 </li>
-                <li className="flex items-center gap-3 text-blue-400 font-bold">
-                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Brand Identity Systems
+                <li className="flex items-center gap-3 text-cyan-400 font-bold">
+                  <img src="/images/gold-star.webp" className="w-4 h-4" alt="star" /> Brand Identity Systems
                 </li>
-                <li className="flex items-center gap-3 text-blue-400 font-bold">
-                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Strategic SEO & Marketing
+                <li className="flex items-center gap-3 text-cyan-400 font-bold">
+                  <img src="/images/gold-star.webp" className="w-4 h-4" alt="star" /> Strategic SEO & Marketing
                 </li>
-                <li className="flex items-center gap-3 text-blue-400 font-bold">
-                  <img src="/images/star.webp" className="w-4 h-4" alt="star" /> Hispanic Market Fluency
+                <li className="flex items-center gap-3 text-cyan-400 font-bold">
+                  <img src="/images/gold-star.webp" className="w-4 h-4" alt="star" /> Hispanic Market Fluency
                 </li>
               </ul>
-              <div className="pt-6 border-t border-blue-500/20 mt-auto">
-                <p className="text-sm text-blue-400 font-bold italic">"Design-Thinking + Engineering Logic + AI Velocity."</p>
+              <div className="pt-6 border-t border-cyan-500/20 mt-auto">
+                <p className="text-sm text-cyan-400 font-bold italic">"Design-Thinking + Engineering Logic + AI Velocity."</p>
               </div>
             </GlowCard>
 
@@ -145,19 +145,19 @@ const TechStack = () => {
               <h4 className="text-white-50 font-bold uppercase tracking-tighter text-sm mb-2">The Creative</h4>
               <p className="text-xl font-bold text-white mb-6">Standard Designer</p>
               <ul className="space-y-4 mb-8 flex-grow">
-                <li className="flex items-center gap-3 text-blue-400 text-sm font-semibold">
+                <li className="flex items-center gap-3 text-cyan-400 text-sm font-semibold">
                   <span>✓</span> Design Execution
                 </li>
-                <li className="flex items-center gap-3 text-pink-500 text-sm">
+                <li className="flex items-center gap-3 text-pink-300 text-sm">
                   <span>✗</span> Frontend Code
                 </li>
-                <li className="flex items-center gap-3 text-pink-500 text-sm">
+                <li className="flex items-center gap-3 text-pink-300 text-sm">
                   <span>✗</span> AI Automation
                 </li>
-                <li className="flex items-center gap-3 text-blue-400 text-sm font-semibold">
+                <li className="flex items-center gap-3 text-cyan-400 text-sm font-semibold">
                   <span>✓</span> Brand Identity
                 </li>
-                <li className="flex items-center gap-3 text-pink-500 text-sm">
+                <li className="flex items-center gap-3 text-pink-300 text-sm">
                   <span>✗</span> SEO Architecture
                 </li>
                 <li className="flex items-center gap-3 text-white/40 text-sm italic">

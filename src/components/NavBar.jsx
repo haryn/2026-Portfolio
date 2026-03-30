@@ -1,10 +1,10 @@
 import { useState, useEffect } from "react";
-
 import { navLinks } from "../constants";
 
 const NavBar = () => {
   const [scrolled, setScrolled] = useState(false);
   const [isDropdownOpen, setIsDropdownOpen] = useState(false);
+  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -20,12 +20,20 @@ const NavBar = () => {
     { name: "Skills", link: "#skills" },
     { name: "Clients", link: "#logo-showcase" },
     { name: "Industries", link: "#abilities" },
-    { name: "Force Multiplier", link: "#competitive-positioning" },
+    { name: "Multiplier", link: "#competitive-positioning" },
   ];
 
   return (
     <header className={`navbar ${scrolled ? "scrolled" : "not-scrolled"}`}>
       <div className="inner">
+        <div className="lg:hidden">
+          <button onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}>
+            <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+            </svg>
+          </button>
+        </div>
+
         <a href="#hero" className="logo"><img src="/images/logos/haryn_logo.webp" alt="HARYN.US Logo" style={{ height: '70px' }} /></a>
 
         <nav className="desktop">
@@ -84,6 +92,35 @@ const NavBar = () => {
           </a>
         </div>
       </div>
+      {isMobileMenuOpen && (
+        <div className="lg:hidden absolute top-0 left-0 w-full h-screen bg-black-100/90 backdrop-blur-sm z-50">
+          <div className="flex justify-end p-4">
+            <button onClick={() => setIsMobileMenuOpen(false)}>
+              <svg className="w-6 h-6 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M6 18L18 6M6 6l12 12"></path>
+              </svg>
+            </button>
+          </div>
+          <nav className="flex flex-col items-center justify-center h-full">
+            <ul>
+              {navLinks.map(({ link, name }) => (
+                <li key={name} className="group py-4">
+                  <a href={link} onClick={() => setIsMobileMenuOpen(false)}>
+                    <span>{name}</span>
+                  </a>
+                </li>
+              ))}
+              {experienceLinks.map(({ link, name }) => (
+                <li key={name} className="group py-4">
+                  <a href={link} onClick={() => setIsMobileMenuOpen(false)}>
+                    <span>{name}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        </div>
+      )}
     </header>
   );
 }

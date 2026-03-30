@@ -1,4 +1,4 @@
-import { OrbitControls } from "@react-three/drei";
+import { OrbitControls, Environment } from "@react-three/drei";
 import { Canvas } from "@react-three/fiber";
 import { Suspense } from "react";
 import { useMediaQuery } from "react-responsive";
@@ -10,10 +10,12 @@ const ContactExperience = () => {
 
   return (
     <Canvas shadows camera={{ position: [0, 0, 5], fov: 45 }}>
-      {/* deep blue ambient from Hero */}
-      <ambientLight intensity={0.5} color="#1a1a40" />
-      <pointLight position={[10, 10, 10]} intensity={1.5} />
-      <spotLight position={[-10, 10, 10]} angle={0.15} penumbra={1} intensity={1} />
+      <ambientLight intensity={1.5} color="#1a1a40" />
+      <directionalLight position={[10, 10, 5]} intensity={2} />
+      <pointLight position={[-10, -10, -10]} intensity={1} />
+      <spotLight position={[10, 10, 10]} angle={0.15} penumbra={1} intensity={1} />
+
+      <Environment preset="city" />
 
       <OrbitControls
         enableZoom={true}
@@ -23,8 +25,8 @@ const ContactExperience = () => {
 
       <Suspense fallback={null}>
         <group
-          scale={isMobile ? 1.5 : 2.5}
-          position={[0, 0, 0]}
+          scale={isMobile ? 4.125 : 6.875}
+          position={[0, -1, 0]}
           rotation={[0, 0, 0]}
         >
           <ArPunk />
