@@ -27,10 +27,10 @@ const words = [
 ];
 
 const counterItems = [
-  { value: 28, suffix: "+", label: "Years of Cross-Disciplinary Mastery" },
-  { value: 500, suffix: "+", label: "Enterprise-Scale Projects" },
+  { value: 28, suffix: "+", label: "Years of Digital Mastery" },
+  { value: +150, suffix: "+", label: "Enterprise-Scale Projects" },
   { value: 98, suffix: "%", label: "Strategic Partner Retention" },
-  { value: 47, suffix: "+", label: "AI-Enhanced Systems" },
+  { value: 35, suffix: "+", label: "AI-Enhanced Systems" },
 ];
 
 const logoIconsList = [
@@ -108,18 +108,18 @@ const logoIconsList = [
 const abilities = [
   {
     imgPath: "/images/seo.png",
-    title: "Creative Systems Architecture",
-    desc: "Synthesizing aesthetic mastery with technical logic. I engineer digital ecosystems that pair visionary design with intelligent automation, transforming static interfaces into scalable, high-performance assets.",
+    title: "Online/SEO Marketing",
+    desc: "I create high-performance marketing solutions where AI automation, SEO precision, and culturally intelligent Spanish strategy converge to generate real returns in the U.S. multi-cultural market.",
+  },
+  {
+    imgPath: "/images/devices.png",
+    title: "Advanced AI Workflows",
+    desc: "I architect intelligent workflows that merge clean, scalable web systems with AI-driven automation—turning static products into adaptive, high-performance ecosystems.",
   },
   {
     imgPath: "/images/chat.png",
-    title: "Advanced AI Workflows",
-    desc: "Designing pipelines for automated mass production of digital products. Expert in programming via CLI with AI assistance and developing AI-enhanced applications through Google AI Studio and agentic systems.",
-  },
-  {
-    imgPath: "/images/time.png",
-    title: "Scalable Digital Solutions",
-    desc: "Architecting full-cycle product growth through technical mastery. Delivering high-fidelity brand foundations, database-driven applications, and integrated AI automation pipelines.",
+    title: "Scalable Branding Solutions",
+    desc: "I design brands with intention — combining strategic consultation, professional logos, and conversion-focused pixel-perfect marketing assets to create cohesive identities that perform across every digital/print channel.",
   },
 ];
 
@@ -184,12 +184,12 @@ const expCards = [
     review: "Consolidating 28 years of elite enterprise mastery delivering digital transformation for global recognized brands, including JP Morgan, McDonald's, Chevrolet, and Capital One—bridging visionary design with high-performance engineering.",
     imgPath: "/images/logos/capital_one.png",
     logoPath: "/images/logos/h_logo.svg",
-    title: "Principal Creative Technologist",
+    title: "Principal Creative Technologist - Full Stack Developer, Graphic Designer, Brand Strategist, AI workflow Architect",
     date: "1998 - Present",
     responsibilities: [
       "Project Management end-to-end brand architecture and scalable web engineering for global enterprises",
-      "Mastery in Graphic Design, Multimedia, Web Development, and Strategic Consulting.",
-      "Pioneered early adoption of responsive design, SEO architecture, and conversion optimization",
+      "Mastery in Graphic Design, Multimedia, Web Development, Branding and Strategic Marketing Consulting.",
+      "Pioneered early adoption of responsive design, SEO strategic implementations, and conversion optimization",
       "Mentored cross-functional teams in design-thinking, agile development, and AI integration",
     ],
   },
@@ -201,23 +201,23 @@ const expCards = [
     date: "2020 - Present",
     responsibilities: [
       "Developed Cognitive AI-powered psychological breakthrough journaling application for behavioral pattern recognition and trading psychology",
-      "Engineered multilingual AI audio pipelines: prosody-directed TTS with dynamic soundscapes for immersive experiences",
-      "Produced drone cinematography and subliminal audio systems leveraging binaural frequency research for subconscious reprogramming",
-      "Provided certified simultaneous interpretation for City of Dallas, immigration interviews, school districts, and healthcare and disability cases",
+      "Engineered multilingual AI audio pipelines: Using prosody-directed TTS models with dynamic soundscapes for immersive experiences and subliminal audio systems leveraging binaural frequency research for subconscious reprogramming",
+      "Produced drone cinematography and visual media as part of a comprehensive branding approach, enabling location-driven storytelling and scalable market reach across digital channels and television. ",
     ],
   },
   {
     review: "Bridging communication gaps in high-stakes environments with precision, neutrality, and cultural fluency.",
     imgPath: "/images/logos/vianet.png",
     logoPath: "/images/logos/m_logo.svg",
-    title: "Spanish/English Interpreter",
+    title: "Certified Spanish/English Interpreter",
     date: "2025 - Present",
     responsibilities: [
-      "Provide accurate Spanish/English translation and interpretation for education, healthcare, immigration, and private sectors.",
-      "Perform simultaneous and consecutive interpretation in high-stakes settings with precision.",
-      "Uphold neutrality and confidentiality, adhering to ethical and industry standards.",
-      "Apply active listening and quick problem-solving to address linguistic and cultural challenges.",
-      "Documentation of services for billing and compliance.",
+      "Advise and execute culturally informed Spanish-language marketing and communication strategies to effectively reach and engage minority and Hispanic markets.",
+      "Leverage native-level Spanish fluency to adapt brand messaging, campaigns, and content for cultural relevance, trust-building, and conversion.",
+      "Support high-impact marketing initiatives by ensuring linguistic accuracy, cultural nuance, and tone alignment across digital, print, and multimedia assets.",
+      "Bridge cultural and communication gaps between brands and Spanish-speaking audiences through strategic listening, audience insight, and messaging optimization.",
+      "Develop and execute SEO-driven online marketing strategies tailored to Hispanic and minority markets, leveraging native-level Spanish fluency and cultural insight to increase visibility, traffic, and conversions.",
+      "Optimize Spanish-language web content, metadata, and digital assets to align with search intent, cultural nuance, and brand voice—driving high-ROI organic growth.",
     ],
   },
 ];

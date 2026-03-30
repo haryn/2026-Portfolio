@@ -13,7 +13,7 @@ const ShowcaseSection = () => {
       title: "Elliott AC: Enterprise Re-Brand & SEO Strategy",
       image: "/images/elliot_ac.webp",
       bgColor: "bg-blue-900/20",
-      url: "https://elliottac.com/",
+      url: "https://github.com/haryn/elliott-ac",
       github: "https://github.com/haryn",
       content: {
         challenge: "Local HVAC company needed a full identity overhaul with digital lead generation.",
@@ -22,23 +22,23 @@ const ShowcaseSection = () => {
       },
       aiTransparency: {
         workflow: "Enterprise SEO Architecture",
-        tools: ["Google Search Console", "Ahrefs", "Market Intelligence"]
+        tools: ["Google Ad-words", "SEO optimized HTML5/CSS/JSON", "Marketing Consulting"]
       }
     },
     {
-      title: "AI Trading Journal & Coaching System",
-      image: "/images/mind_edge.webp",
+      title: "AI Trading Journal & Coaching Platform",
+      image: "/images/ai-trading-coach.png",
       bgColor: "bg-[#FFEFDB]/10",
       url: "https://github.com/haryn/",
       github: "https://github.com/haryn",
       content: {
         challenge: "Traders suffer from recurring psychological pitfalls and inconsistent journaling.",
         solution: "Full-stack web application with journaling, analytics, and RAG-based AI coach.",
-        accelerator: "AI coach layer identifies behavioral patterns and flags psychological biases.",
+        accelerator: "AI coaching layer that analyzes behavior to reveal cognitive and core psychological gaps.",
       },
       aiTransparency: {
-        workflow: "RAG System implementation",
-        tools: ["Google AI Studio", "LangChain", "Node.js"]
+        workflow: "NL AI Chat bot with a trading journal interface and a RAG System implementation",
+        tools: ["Google AI Studio", "Gemini 2.5", "Genkit"]
       }
     },
     {
@@ -50,43 +50,43 @@ const ShowcaseSection = () => {
       content: {
         challenge: "15-year client rebranded and moved, losing first-page Google ranking.",
         solution: "Full visual rebrand aligned to new identity and updated tech stack.",
-        accelerator: "Custom AI workflow rebuilt the site and SEO in under 3 days.",
+        accelerator: "A custom AI-driven workflow rebuilt the site and enhanced SEO in a few days, resulting in a #1 organic Google ranking with zero ad spend."
       },
       aiTransparency: {
         workflow: "Automated Pipeline",
-        tools: ["AI-CLI", "React", "Tailwind CSS"]
+        tools: ["Multi-Model CLI Automation", "React", "Next.js", "Tailwind CSS", "Firebase Deployment = 3.13MB"]
       }
     },
     {
       title: "Automated Ebook-to-Audiobook Pipeline",
-      image: "/images/programing.webp",
+      image: "/images/ebook-audiobook.png",
       bgColor: "bg-green-900/10",
       url: "https://github.com/haryn/",
       github: "https://github.com/haryn",
       content: {
         challenge: "Manual audiobook production is time-intensive and cost-prohibitive.",
         solution: "Multi-step content transformation pipeline with quality checkpoints.",
-        accelerator: "End-to-end AI automation: text parsing, voice synthesis, and packaging.",
+        accelerator: "End-to-end AI automation: text parsing with prosody, multilingual voice synthesis, and packaging.",
       },
       aiTransparency: {
         workflow: "Production Pipeline",
-        tools: ["Python", "TTS Models", "FFmpeg"]
+        tools: ["Python", "EdgeTTS Models", "FFmpeg", "CLI-pipeline"]
       }
     },
     {
-      title: "AI-Driven Binaural Audio Series",
-      image: "/images/drone.webp",
+      title: "AI-Produced Binaural Audio Series",
+      image: "/images/binaural-programming.png",
       bgColor: "bg-purple-900/10",
       url: "https://github.com/haryn/",
       github: "https://github.com/haryn",
       content: {
         challenge: "Producing high-quality layered binaural audio for auto-suggestion at scale.",
         solution: "Framework combining scripting, frequency layering, and export automation.",
-        accelerator: "AI pipeline automated full cycle: scripting, voice generation, and mixing.",
+        accelerator: "AI pipeline automated full cycle: research,scripting, gendered/multilingual voice synthesis, and binaural mixing.",
       },
       aiTransparency: {
-        workflow: "AI Mastering & Synthesis",
-        tools: ["Local LLMs", "Binaural Synthesis", "Audio Automation"]
+        workflow: "AI Frontier Research, Automated: Mixing/Mastering & Synthesis",
+        tools: ["Gendered/Multilingual Local TTS and Gemini 2.5 TTS Synthesis", "Binaural Synthesis", "Audio Automation"]
       }
     }
   ];
