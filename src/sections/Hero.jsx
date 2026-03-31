@@ -57,7 +57,7 @@ const Hero = () => {
             />
 
             {/* Mobile Video Visual */}
-            <div className="lg:hidden w-full aspect-video rounded-xl overflow-hidden mb-10 border border-white/10 shadow-2xl bg-black/20">
+            <div className="lg:hidden w-full h-[320px] rounded-xl overflow-hidden mb-10 border border-white/10 shadow-2xl bg-black/20">
               <iframe
                 width="100%"
                 height="100%"
@@ -73,8 +73,8 @@ const Hero = () => {
         </header>
 
         {/* RIGHT: Background Visual (Desktop) */}
-        <div className="absolute right-15 top-15 z-0 h-full w-full lg:w-1/3 hidden lg:flex items-center justify-end pt-20">
-          <div className="w-full aspect-video lg:aspect-square rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-black/20 backdrop-blur-sm">
+        <div className="absolute right-5 top-15 z-0 h-full w-full lg:max-w-[50%] hidden lg:flex items-center justify-end pt-10">
+          <div className="w-full aspect-video rounded-3xl overflow-hidden border border-white/10 shadow-2xl bg-black/20 backdrop-blur-sm">
             <iframe
               width="100%"
               height="100%"

@@ -25,8 +25,8 @@ const ContactExperience = () => {
 
       <Suspense fallback={null}>
         <group
-          scale={isMobile ? 4.125 : 6.875}
-          position={[0, -1, 0]}
+          scale={isMobile ? 5 : 8}
+          position={[0, -2, 0]}
           rotation={[0, 0, 0]}
         >
           <ArPunk />
