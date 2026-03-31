@@ -14,7 +14,7 @@ const ShowcaseSection = () => {
       image: "/images/elliot_ac.webp",
       bgColor: "bg-blue-900/20",
       url: "https://github.com/haryn/elliott-ac",
-      github: "https://github.com/haryn",
+      github: "https://github.com/haryn/elliott-ac",
       content: {
         challenge: "Local HVAC company needed a full identity overhaul with digital lead generation.",
         solution: "Complete brand identity system fused with high-performance SEO architecture.",
@@ -29,8 +29,8 @@ const ShowcaseSection = () => {
       title: "AI Trading Journal & Coaching Platform",
       image: "/images/ai-trading-coach.webp",
       bgColor: "bg-[#FFEFDB]/10",
-      url: "https://github.com/haryn/",
-      github: "https://github.com/haryn",
+      url: "https://github.com/haryn/ai_trading_journal",
+      github: "https://github.com/haryn/ai_trading_journal",
       content: {
         challenge: "Traders suffer from recurring psychological pitfalls and inconsistent journaling.",
         solution: "Full-stack web application with journaling, analytics, and RAG-based AI coach.",
@@ -46,7 +46,7 @@ const ShowcaseSection = () => {
       image: "/images/ntxautowerks.webp",
       bgColor: "bg-[#FFE7EB]/10",
       url: "https://ntxautowerks.com/",
-      github: "https://github.com/haryn",
+      github: "https://github.com/haryn/north-texas-autowerks/",
       content: {
         challenge: "15-year client rebranded and moved, losing first-page Google ranking.",
         solution: "Full visual rebrand aligned to new identity and updated tech stack.",
@@ -61,8 +61,8 @@ const ShowcaseSection = () => {
       title: "Automated Ebook-to-Audiobook Pipeline",
       image: "/images/ebook-audiobook.webp",
       bgColor: "bg-green-900/10",
-      url: "https://github.com/haryn/",
-      github: "https://github.com/haryn",
+      url: "https://github.com/haryn/audiobook-pipeline/.",
+      github: "https://github.com/haryn/audiobook-pipeline/.",
       content: {
         challenge: "Manual audiobook production is time-intensive and cost-prohibitive.",
         solution: "Multi-step content transformation pipeline with quality checkpoints.",
@@ -77,8 +77,8 @@ const ShowcaseSection = () => {
       title: "AI-Produced Binaural Audio Series",
       image: "/images/binaural-programming.webp",
       bgColor: "bg-purple-900/10",
-      url: "https://github.com/haryn/",
-      github: "https://github.com/haryn",
+      url: "https://github.com/haryn/mind_mastery_audio/.",
+      github: "https://github.com/haryn/mind_mastery_audio/.",
       content: {
         challenge: "Producing high-quality layered binaural audio for auto-suggestion at scale.",
         solution: "Framework combining scripting, frequency layering, and export automation.",
