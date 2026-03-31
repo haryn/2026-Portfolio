@@ -79,7 +79,7 @@ const NavBar = () => {
         </div>
 
         <div className="flex gap-4">
-          <a href="/resume/resume.html" target="_blank" rel="noopener noreferrer" className="contact-btn group">
+          <a href="/resume/index.html" target="_blank" rel="noopener noreferrer" className="contact-btn group">
             <div className="inner">
               <span>Resume</span>
             </div>
