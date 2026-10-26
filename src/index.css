@@ -468,5 +468,53 @@ section {
 }
 
 .card:hover::before {
-  opacity: 1;
+opacity: 1;
+}
+
+/* ========================================
+ Neon Gradient — Resume | Contact
+ ======================================== */
+
+.neon-gradient-text {
+background: linear-gradient(
+  90deg,
+  #00F2FF 0%,
+  #FF00E5 50%,
+  #00F2FF 100%
+);
+background-size: 200% auto;
+background-position: 0% center;
+-webkit-background-clip: text;
+background-clip: text;
+-webkit-text-fill-color: transparent;
+font-weight: 700;
+padding: 8px 12px;
+border-radius: 8px;
+transition: filter 0.3s ease, text-shadow 0.3s ease;
+}
+
+/* Ensure every child inherits the transparent fill so the
+ parent's clipped gradient remains visible through them */
+.neon-gradient-text * {
+-webkit-text-fill-color: transparent;
+color: inherit;
+}
+
+.neon-gradient-text a {
+text-decoration: none;
+color: inherit;
+display: inline-flex;
+align-items: center;
+}
+
+/* Hover: continuously slide the gradient + add a soft neon glow */
+.neon-gradient-text:hover {
+animation: neon-shift 1.5s linear infinite;
+filter: drop-shadow(0 0 6px rgba(0, 242, 255, 0.45))
+       drop-shadow(0 0 6px rgba(255, 0, 229, 0.45));
+}
+
+@keyframes neon-shift {
+0%   { background-position: 0%   center; }
+100% { background-position: 200% center; }
 }

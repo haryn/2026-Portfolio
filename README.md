@@ -22,7 +22,7 @@ The application follows a component-based design pattern, separating concerns be
 ### File Structure
 
 - `src/App.jsx`: Main Layout & State orchestration.
-- `src/components/canvas/`: Interactive 3D components (Earth, Stars, Ball).
+- `src/components/canvas/`: Interactive 3D components.
 - `src/components/`: DOM-based UI sections (Navbar, Hero, About, Tech, Works, Feedbacks).
 - `src/utils/`: Global animation utilities (`motion.ts`) and data configuration (`constants.ts`).
 

@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
@@ -7,6 +7,11 @@ gsap.registerPlugin(ScrollTrigger);
 
 const ShowcaseSection = () => {
   const sectionRef = useRef(null);
+  const [activeProject, setActiveProject] = useState(null);
+  
+  const handleToggle = (index) => {
+    setActiveProject(prev => prev === index ? null : index);
+  };
   
   const projects = [
     {
@@ -125,7 +130,10 @@ const ShowcaseSection = () => {
         
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10">
           {/* Main Project (Wide) */}
-          <div className="lg:col-span-2 project-card group relative">
+          <div 
+            className="lg:col-span-2 project-card group relative"
+            onClick={() => handleToggle(0)}
+          >
             <div className={`rounded-3xl overflow-hidden border border-white/10 ${projects[0].bgColor} backdrop-blur-sm`}>
               <div className="flex flex-col md:flex-row">
                 <div className="md:w-1/2 overflow-hidden relative">
@@ -135,7 +143,7 @@ const ShowcaseSection = () => {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   {/* AI Transparency Overlay */}
-                  <div className="absolute inset-0 bg-black/80 flex flex-col justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-6 text-center">
+                  <div className={`absolute inset-0 bg-black/80 flex flex-col justify-center items-center transition-opacity duration-300 p-6 text-center ${activeProject === 0 ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'}`}>
                     <span className="text-blue-400 font-bold mb-2 uppercase tracking-widest text-sm">System Transparency</span>
                     <h4 className="text-white font-bold text-xl mb-4">{projects[0].aiTransparency.workflow}</h4>
                     <div className="flex flex-wrap justify-center gap-2">
@@ -162,6 +170,7 @@ const ShowcaseSection = () => {
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full transition-colors self-start"
+                      onClick={(e) => e.stopPropagation()}
                     >
                       View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-4 h-4" />
                     </a>
@@ -171,6 +180,7 @@ const ShowcaseSection = () => {
                       rel="noopener noreferrer"
                       className="bg-white/10 hover:bg-white/20 p-3 rounded-full transition-colors"
                       title="View Code"
+                      onClick={(e) => e.stopPropagation()}
                     >
                       <img src="/images/github.svg" alt="github" className="w-6 h-6" />
                     </a>
@@ -181,63 +191,72 @@ const ShowcaseSection = () => {
           </div>
 
           {/* Secondary Projects Grid */}
-          {projects.slice(1).map((project, index) => (
-            <div key={index} className="project-card h-full group">
-              <div className={`rounded-3xl p-8 border border-white/10 ${project.bgColor} backdrop-blur-sm h-full flex flex-col relative overflow-hidden`}>
-                <div className="rounded-2xl overflow-hidden mb-6 h-48 md:h-64 relative">
-                  <img 
-                    src={project.image} 
-                    alt={project.title} 
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  {/* AI Transparency Overlay */}
-                  <div className="absolute inset-0 bg-black/80 flex flex-col justify-center items-center opacity-0 group-hover:opacity-100 transition-opacity duration-300 p-4 text-center">
-                    <span className="text-blue-400 font-bold mb-1 uppercase tracking-widest text-xs">System Transparency</span>
-                    <h4 className="text-white font-bold text-lg mb-3">{project.aiTransparency.workflow}</h4>
-                    <div className="flex flex-wrap justify-center gap-2">
-                      {project.aiTransparency.tools.map((tool, i) => (
-                        <span key={i} className="bg-white/10 text-white/80 px-2 py-1 rounded-full text-[10px]">
-                          {tool}
-                        </span>
-                      ))}
+          {projects.slice(1).map((project, index) => {
+            const projectIndex = index + 1;
+            return (
+              <div 
+                key={projectIndex} 
+                className="project-card h-full group"
+                onClick={() => handleToggle(projectIndex)}
+              >
+                <div className={`rounded-3xl p-8 border border-white/10 ${project.bgColor} backdrop-blur-sm h-full flex flex-col relative overflow-hidden`}>
+                  <div className="rounded-2xl overflow-hidden mb-6 h-48 md:h-64 relative">
+                    <img 
+                      src={project.image} 
+                      alt={project.title} 
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    />
+                    {/* AI Transparency Overlay */}
+                    <div className={`absolute inset-0 bg-black/80 flex flex-col justify-center items-center transition-opacity duration-300 p-4 text-center ${activeProject === projectIndex ? 'opacity-100' : 'opacity-0 group-hover:opacity-100'}`}>
+                      <span className="text-blue-400 font-bold mb-1 uppercase tracking-widest text-xs">System Transparency</span>
+                      <h4 className="text-white font-bold text-lg mb-3">{project.aiTransparency.workflow}</h4>
+                      <div className="flex flex-wrap justify-center gap-2">
+                        {project.aiTransparency.tools.map((tool, i) => (
+                          <span key={i} className="bg-white/10 text-white/80 px-2 py-1 rounded-full text-[10px]">
+                            {tool}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
-                </div>
-                <h3 className="text-xl font-bold text-white mb-4">
-                  {project.title}
-                </h3>
-                <div className="space-y-3 text-white/60 text-sm mb-6">
-                  <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Challenge</span> {project.content.challenge}</p>
-                  <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Solution</span> {project.content.solution}</p>
-                  <p><span className="font-bold text-blue-400 block uppercase text-[10px] tracking-wider mb-1">AI Accelerator</span> {project.content.accelerator}</p>
-                  {project.content.promotion && (
-                    <p className="bg-blue-500/20 text-blue-300 p-2 rounded-lg border border-blue-500/30 font-bold text-xs mt-4 animate-pulse">
-                      {project.content.promotion}
-                    </p>
-                  )}
-                </div>
-                <div className="mt-auto pt-6 border-t border-white/5 flex flex-wrap items-center gap-3">
-                   <a 
-                    href={project.url} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition-colors text-sm"
-                  >
-                    View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-3 h-3" />
-                  </a>
-                  <a 
-                    href={project.github} 
-                    target="_blank" 
-                    rel="noopener noreferrer"
-                    className="bg-white/10 hover:bg-white/20 p-2.5 rounded-full transition-colors"
-                    title="View Code"
-                  >
-                    <img src="/images/github.svg" alt="github" className="w-4 h-4" />
-                  </a>
+                  <h3 className="text-xl font-bold text-white mb-4">
+                    {project.title}
+                  </h3>
+                  <div className="space-y-3 text-white/60 text-sm mb-6">
+                    <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Challenge</span> {project.content.challenge}</p>
+                    <p><span className="font-bold text-white block uppercase text-[10px] tracking-wider mb-1">Solution</span> {project.content.solution}</p>
+                    <p><span className="font-bold text-blue-400 block uppercase text-[10px] tracking-wider mb-1">AI Accelerator</span> {project.content.accelerator}</p>
+                    {project.content.promotion && (
+                      <p className="bg-blue-500/20 text-blue-300 p-2 rounded-lg border border-blue-500/30 font-bold text-xs mt-4 animate-pulse">
+                        {project.content.promotion}
+                      </p>
+                    )}
+                  </div>
+                  <div className="mt-auto pt-6 border-t border-white/5 flex flex-wrap items-center gap-3">
+                     <a 
+                      href={project.url} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-full transition-colors text-sm"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      View Project <img src="/images/arrow-right.svg" alt="arrow" className="w-3 h-3" />
+                    </a>
+                    <a 
+                      href={project.github} 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="bg-white/10 hover:bg-white/20 p-2.5 rounded-full transition-colors"
+                      title="View Code"
+                      onClick={(e) => e.stopPropagation()}
+                    >
+                      <img src="/images/github.svg" alt="github" className="w-4 h-4" />
+                    </a>
+                  </div>
                 </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
       </div>
     </section>

@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useRef, useState, useEffect } from "react";
 import emailjs from "@emailjs/browser";
 
 import TitleHeader from "../components/TitleHeader";
@@ -15,13 +15,43 @@ const Contact = () => {
     message: "",
   });
 
+  // CAPTCHA state
+  const [captcha, setCaptcha] = useState({ n1: 0, n2: 0, result: 0 });
+  const [userAnswer, setUserAnswer] = useState("");
+  const [captchaError, setCaptchaError] = useState(false);
+
+  const generateCaptcha = () => {
+    const n1 = Math.floor(Math.random() * 10) + 1;
+    const n2 = Math.floor(Math.random() * 10) + 1;
+    setCaptcha({ n1, n2, result: n1 + n2 });
+    setUserAnswer("");
+    setCaptchaError(false);
+  };
+
+  useEffect(() => {
+    generateCaptcha();
+  }, []);
+
   const handleChange = (e) => {
     const { name, value } = e.target;
     setForm({ ...form, [name]: value });
   };
 
+  const handleCaptchaChange = (e) => {
+    setUserAnswer(e.target.value);
+    setCaptchaError(false);
+  };
+
   const handleSubmit = async (e) => {
     e.preventDefault();
+    
+    // Validate CAPTCHA
+    if (parseInt(userAnswer) !== captcha.result) {
+      setCaptchaError(true);
+      generateCaptcha();
+      return;
+    }
+
     setLoading(true);
     setSuccess(false); // Reset success state
 
@@ -35,11 +65,13 @@ const Contact = () => {
 
       setForm({ name: "", email: "", message: "" });
       setSuccess(true); // Show success message
+      generateCaptcha();
       
       // Hide success message after 5 seconds
       setTimeout(() => setSuccess(false), 5000); 
     } catch (error) {
       console.error("EmailJS Error:", error);
+      generateCaptcha();
     } finally {
       setLoading(false);
     }
@@ -97,6 +129,24 @@ const Contact = () => {
                     rows="5"
                     required
                   />
+                </div>
+
+                <div>
+                  <label htmlFor="captcha">Security Check: What is {captcha.n1} + {captcha.n2}?</label>
+                  <input
+                    type="number"
+                    id="captcha"
+                    name="captcha"
+                    value={userAnswer}
+                    onChange={handleCaptchaChange}
+                    placeholder="Enter sum"
+                    required
+                  />
+                  {captchaError && (
+                    <p className="text-red-500 text-sm mt-1 font-semibold">
+                      Incorrect answer. Please try again.
+                    </p>
+                  )}
                 </div>
 
                 <button type="submit" disabled={loading}>

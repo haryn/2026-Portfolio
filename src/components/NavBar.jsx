@@ -79,17 +79,17 @@ const NavBar = () => {
         </div>
 
         <div className="flex gap-4">
-          <a href="/resume/index.html" target="_blank" rel="noopener noreferrer" className="contact-btn group">
-            <div className="inner">
-              <span>Resume</span>
-            </div>
-          </a>
-
-          <a href="#contact" className="contact-btn group">
-            <div className="inner">
-              <span>Contact</span>
-            </div>
-          </a>
+          <div className="neon-gradient-text flex items-center gap-1 text-[16px]">
+            <a href="/resume/index.html" target="_blank" rel="noopener noreferrer">
+              <span className="hidden sm:inline">Resume</span>
+              <span className="inline sm:hidden text-lg">📃</span>
+            </a>
+            <span className="select-none mx-1">|</span>
+            <a href="#contact">
+              <span className="hidden sm:inline">Contact</span>
+              <span className="inline sm:hidden text-lg">📬</span>
+            </a>
+          </div>
         </div>
       </div>
       {isMobileMenuOpen && (
