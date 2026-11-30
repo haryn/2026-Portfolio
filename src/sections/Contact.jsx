@@ -8,6 +8,7 @@ const Contact = () => {
   const formRef = useRef(null);
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false); // Add success state
+  const [submitError, setSubmitError] = useState(false);
 
   const [form, setForm] = useState({
     name: "",
@@ -44,11 +45,15 @@ const Contact = () => {
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    
+    setSubmitError(false);
+
     // Validate CAPTCHA
-    if (parseInt(userAnswer) !== captcha.result) {
+    if (parseInt(userAnswer, 10) !== captcha.result) {
       setCaptchaError(true);
-      generateCaptcha();
+      const n1 = Math.floor(Math.random() * 10) + 1;
+      const n2 = Math.floor(Math.random() * 10) + 1;
+      setCaptcha({ n1, n2, result: n1 + n2 });
+      setUserAnswer("");
       return;
     }
 
@@ -65,13 +70,14 @@ const Contact = () => {
 
       setForm({ name: "", email: "", message: "" });
       setSuccess(true); // Show success message
+      setSubmitError(false);
       generateCaptcha();
-      
+
       // Hide success message after 5 seconds
-      setTimeout(() => setSuccess(false), 5000); 
+      setTimeout(() => setSuccess(false), 5000);
     } catch (error) {
       console.error("EmailJS Error:", error);
-      generateCaptcha();
+      setSubmitError(true);
     } finally {
       setLoading(false);
     }
@@ -164,6 +170,12 @@ const Contact = () => {
                 {success && (
                   <p className="text-green-400 text-center font-semibold mt-2">
                     Message Sent! Thank you.
+                  </p>
+                )}
+
+                {submitError && (
+                  <p className="text-red-500 text-center font-semibold mt-2">
+                    Something went wrong sending your message. Please try again.
                   </p>
                 )}
 
